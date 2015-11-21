@@ -1,16 +1,37 @@
 # Mac環境における IkaLog 開発環境の構築
 
 IkaLog 開発（もしくは実効）に必要な Python 3.4 環境を MacOS X 上に開発するための手順です。
+- MacOS X 上では IkaUI は 利用できませんので注意してください（IkaUI.py の開発はMacで行っていますが）
+- IkaLog.py は MacOS X 上でも動きます。
 
 参考: [開発のヒホ MacでIkaLogを使ってみる](http://hiho-developer.hatenablog.com/entry/20151018/1445154035)
 
-## Homebrew をインストールする
+## ゴール
+
+IkaLog を動作させるにあたって最低限必要となるであろう条件は下記のとおりです。
+
+- Python 3.4.3 もしくは 3.5 あたりをインストールし利用できること。
+- Python 3.X から cv2 モジュール、 numpy モジュールが import できること。
+- Python 3.X のエンコーディング設定が適切(utf-8)に設定されていること。
+- wxPython パッケージがインストールできなくても悲しむ必要はありません。<br>wxPython に依存する IkaUI(Windows向けExEリリース)はMacでも「実行」できますが、現状OSXでの実用は想定していません。IkaLog.pyはwxPython不要です。
+
+ OSX 上で利用するだけなら不要です。<br>OSX 上でも IkaUI を実行できます（開発はOSX上でおこなっています）が、
+
+エンコーディング野確認方法
+````
+import sys
+print sys.getdefaultencoding()
+````
+
+## 環境構築の一例
+
+### Homebrew をインストールする
 
 ````bash
 ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 ````
 
-## Homebrew で Python3, OpenCV 3.x 及びその他依依存パッケージをインストール
+### Homebrew で Python3, OpenCV 3.x 及びその他依依存パッケージをインストール
 
 ````bash
 brew install python3
@@ -28,12 +49,12 @@ pip3 install Pillow
 pip3 install tornado
 ````
 
-IkaUI のテストに必要なパッケージ
+IkaUI のテストに必要なパッケージ (Python 3.4.3)
 ```` 
 pip3 install --upgrade --trusted-host wxpython.org --pre -f http://wxpython.org/Phoenix/snapshot-builds/ wxPython_Phoenix
 pip3 install PyYAML
 ````
-## とりあえずのテスト
+### とりあえずのテスト
 
 Python から各種モジュールがロードできることを確認
 
@@ -44,7 +65,10 @@ Python 3.4.3 (default, Jul 13 2015, 12:18:23)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import cv2
 >>> import numpy
->>> import wx
+>>> import wx ※ Windows向けの IkaUI をクロス開発する場合
+>>> import sys
+>>> print(sys.getdefaultencoding())
+utf-8
 >>> (Ctrl-D入力し終了)
 dhcp44-82:~ hasegaw$
 ```
