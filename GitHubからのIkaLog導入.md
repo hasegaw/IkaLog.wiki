@@ -44,22 +44,23 @@ hasegaw が開発に使っている IkaConfig.py
 ````
 import sys
 
-from ikalog.inputs.cvcapture import CVCapture
+import ikalog.inputs as inputs
 import ikalog.outputs as outputs
 from ikalog.utils import IkaUtils
 
 class IkaConfig:
 
     def config(self):
-        source = CVCapture()
-
         if len(sys.argv) > 1: # 引数を指定した場合はその引数のファイルを読み込んで再生
             print('input from sys.args')
-            source.start_recorded_file(sys.argv[1])
+            source = inputs.CVFile()
+            source.start_video_file(sys.argv[1])
         else:
             if IkaUtils.isWindows():
+                source = inputs.CVCapture()
                 source.start_camera(1)                        # キャプチャデバイスから
             else:
+                source = inputs.AVFoundationCapture()
                 source.start_camera(0)                        # キャプチャデバイスから
 
         source.need_resize = True                    # 720p でない場合はリサイズさせる
