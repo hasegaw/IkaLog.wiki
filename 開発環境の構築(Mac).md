@@ -72,4 +72,7 @@ utf-8
 >>> (Ctrl-D入力し終了)
 dhcp44-82:~ hasegaw$
 ```
-その後の作業は [GitHubからのIkaLog導入](https://github.com/hasegaw/IkaLog/wiki/IkaLog_Installation) を確認してください。
+
+### その後の作業
+
+[GitHubからのIkaLog導入](https://github.com/hasegaw/IkaLog/wiki/IkaLog_Installation) を確認してください。
