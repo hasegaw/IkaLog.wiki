@@ -15,7 +15,7 @@ IkaLog 開発者向け Wiki です。ただ利用するために見てもよい�
 
 ## IkaLog の導入
 
-* [GitHubからのIkaLog導入](GitHubからのIkaLog導入)
+* [GitHubからのIkaLog導入](IkaLog_Installation)
 
 ## IkaLog の開発
 
