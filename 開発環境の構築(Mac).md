@@ -1,6 +1,8 @@
 # Mac環境における IkaLog 開発環境の構築
 
 IkaLog 開発（もしくは実効）に必要な Python 3.4 環境を MacOS X 上に開発するための手順です。
+
+注意
 - MacOS X 上では IkaUI は 利用できませんので注意してください（IkaUI.py の開発はMacで行っていますが）
 - IkaLog.py は MacOS X 上でも動きます。
 
@@ -13,11 +15,9 @@ IkaLog を動作させるにあたって最低限必要となるであろう条�
 - Python 3.4.3 もしくは 3.5 あたりをインストールし利用できること。
 - Python 3.X から cv2 モジュール、 numpy モジュールが import できること。
 - Python 3.X のエンコーディング設定が適切(utf-8)に設定されていること。
-- wxPython パッケージがインストールできなくても悲しむ必要はありません。<br>wxPython に依存する IkaUI(Windows向けExEリリース)はMacでも「実行」できますが、現状OSXでの実用は想定していません。IkaLog.pyはwxPython不要です。
+- wxPython モジュールは IkaUI.py 開発を行う場合に必要となります。 IkaLog.py では不要です。
 
- OSX 上で利用するだけなら不要です。<br>OSX 上でも IkaUI を実行できます（開発はOSX上でおこなっています）が、
-
-エンコーディング野確認方法
+Python3のデフォルトエンコーディングの確認方法
 ````
 import sys
 print sys.getdefaultencoding()
@@ -49,7 +49,7 @@ pip3 install Pillow
 pip3 install tornado
 ````
 
-IkaUI のテストに必要なパッケージ (Python 3.4.3)
+### IkaUI のテストに必要なパッケージ (Python 3.4.3)
 ```` 
 pip3 install --upgrade --trusted-host wxpython.org --pre -f http://wxpython.org/Phoenix/snapshot-builds/ wxPython_Phoenix
 pip3 install PyYAML
@@ -72,3 +72,4 @@ utf-8
 >>> (Ctrl-D入力し終了)
 dhcp44-82:~ hasegaw$
 ```
+その後の作業は [GitHubからのIkaLog導入](https://github.com/hasegaw/IkaLog/wiki/IkaLog_Installation) を確認してください。
