@@ -20,7 +20,7 @@ IkaLog を動作させるにあたって最低限必要となるであろう条�
 Python3のデフォルトエンコーディングの確認方法
 ````
 import sys
-print sys.getdefaultencoding()
+print(sys.getdefaultencoding())
 ````
 
 ## 環境構築の一例
