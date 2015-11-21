@@ -13,7 +13,7 @@ IkaLog 開発（もしくは実行）に必要な Python 3.4 環境を MacOS X �
 IkaLog を動作させるにあたって最低限必要となるであろう条件は下記のとおりです。
 
 - Python 3.4.3 もしくは 3.5 あたりをインストールし利用できること。
-- Python 3.X から cv2 モジュール、 numpy モジュールが import できること。
+- Python 3.X から cv2 モジュール、 numpy などの依存モジュールが import できること。
 - Python 3.X のエンコーディング設定が適切(utf-8)に設定されていること。
 - wxPython モジュールは IkaUI.py 開発を行う場合に必要となります。 IkaLog.py では不要です。
 
