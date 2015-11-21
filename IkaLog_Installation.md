@@ -1,7 +1,9 @@
+# GitHubからのIkaLog導入
 
 ````
 IkaLog の GitHub レポジトリを手元にクローン
 dhcp44-82:work hasegaw$ git clone git@github.com:hasegaw/IkaLog.git
+※ GitHub から認証不要のHTTPSでレポジトリをクローンしたい場合は "git clone https://github.com/hasegaw/IkaLog.git"
 Cloning into 'IkaLog'...
 remote: Counting objects: 2494, done.
 remote: Compressing objects: 100% (101/101), done.
