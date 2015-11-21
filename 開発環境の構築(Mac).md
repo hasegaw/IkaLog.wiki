@@ -73,6 +73,13 @@ utf-8
 dhcp44-82:~ hasegaw$
 ```
 
-### その後の作業
-
+### IkaLog導入
 [GitHubからのIkaLog導入](https://github.com/hasegaw/IkaLog/wiki/IkaLog_Installation) を確認してください。
+
+### キャプチャデバイスの確認と設定
+
+- BlackMagic UltraStudio Recorder を Thunderbolt で接続し、WiiU の 720p 画像を入力します。
+- BlackMagic MediaExpress アプリケーションを起動し "Log and Capture" でキャプチャ画像が出ることを確認します。
+- BlackMagic MediaExpress アプリケーションを終了します。
+- [インプットプラグインを単体で動かす](インプットプラグインを単体で動かす) を参考に AVFoundationCapture.py を実行し、キャプチャ機能が動作すること、指定すべきデバイス番号を確認します。
+- IkaConfig.py で AVFoundationCapture をソースとして指定します。この際に先のデバイス番号が必要になります。
