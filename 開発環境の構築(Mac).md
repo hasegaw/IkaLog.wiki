@@ -1,6 +1,6 @@
 # Mac環境における IkaLog 開発環境の構築
 
-IkaLog 開発（もしくは実効）に必要な Python 3.4 環境を MacOS X 上に開発するための手順です。
+IkaLog 開発（もしくは実行）に必要な Python 3.4 環境を MacOS X 上に開発するための手順です。
 
 注意
 - MacOS X 上では IkaUI は 利用できませんので注意してください（IkaUI.py の開発はMacで行っていますが）
