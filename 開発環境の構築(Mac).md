@@ -49,7 +49,7 @@ pip3 install Pillow
 pip3 install tornado
 ````
 
-### IkaUI のテストに必要なパッケージ (Python 3.4.3)
+### IkaUI の開発に必要なパッケージ (Python 3.4.3)
 ```` 
 pip3 install --upgrade --trusted-host wxpython.org --pre -f http://wxpython.org/Phoenix/snapshot-builds/ wxPython_Phoenix
 pip3 install PyYAML
