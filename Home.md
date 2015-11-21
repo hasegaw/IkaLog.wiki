@@ -3,10 +3,9 @@
 
 ## WinIkaLog (お手軽EXE版)
 
-ダウンロードしたらほぼそのまま使える Windows 版バイナリ (WinIkaLog) の利用方法については下記のサイトを見てください。
-
-* [はじめてのIkaLog GUI版](https://github.com/hasegaw/IkaLog/blob/master/doc/IkaUI.md)
-
+* [はじめてのIkaLog GUI版](https://github.com/hasegaw/IkaLog/blob/master/doc/IkaUI.md) - ダウンロードしたらほぼそのまま使える Windows 版バイナリ
+* [HDMI キャプチャデバイスの選び方](CaptureDevices) - 動作確認済みキャプチャ機器などの情報はこちら
+* [IkaLog Store （IkaLog 作者に還元できるアフィリエイトリンク集）](http://d.ballade.jp/2015/10/IkaLogStore.html)
 
 ## 環境構築方法
 
