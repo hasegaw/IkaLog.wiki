@@ -27,6 +27,7 @@ Blackmagic Design社製キャプチャカード（Decklink SDK経由）
                               libopencore-amrnb-dev libopencore-amrwb-dev \
                               libtheora-dev libvorbis-dev libxvidcore-dev \
                               python-pip python-virtualenv virtualenvwrapper \
+                              libblas-dev libatlas-dev libatlas-base-dev \
                               x264 v4l-utils unzip
 
 ### virtualenv及びvirtualenvwrapperの設定を有効にするために.bashrcを読み込む
@@ -111,3 +112,6 @@ virtualenvに入る場合は
 
     (ikalog)$ deactivate
     $
+
+## 変更履歴
+2015/11/24 libblas-dev libatlas-dev libatlas-base-dev のインストールを追記
