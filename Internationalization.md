@@ -1,6 +1,6 @@
 # Internationalization (i18n)
 
-While IkaLog is Japanese-based software as of today, hasegaw (and probably other IkaLog developers) are flexible to support other language versions of Splatoon - if developers are interested in expanding language support. In fact, more than 50% of Splatoon sales are non-Japanese version. I'd happy to expand this software to more people, according to Nintendo IR. 
+While IkaLog is Japanese-based software as of today, hasegaw (and probably other IkaLog developers) are flexible to support other language versions of Splatoon - if developers are interested in expanding language support. In fact, more than 50% of Splatoon sales are non-Japanese version. I'd happy to expand this software to more people, according to Nintendo IR, so I18N support defintely expands IkaLog opportunity. 
 
 Contact: @hasegaw at Twitter.
 
