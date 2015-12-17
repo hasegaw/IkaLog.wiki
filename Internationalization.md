@@ -8,7 +8,7 @@ Contact: @hasegaw at Twitter.
 ## What we need
 
 - Engineering resource (Python program development, and mask data manipulation)
-- Screenshots and very HQ videos (>6Kbps x264 recommended), to manipulate masks and test.
+- Screenshots and very HQ videos (>6Mbps x264 recommended), to manipulate masks and test.
 
 ## Tasks
 
