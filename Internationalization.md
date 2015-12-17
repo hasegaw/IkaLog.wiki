@@ -7,7 +7,8 @@ Contact: @hasegaw at Twitter.
 
 ## What we need
 
-- Engineering resource (Python program development)
+- Engineering resource (Python program development, and mask data manipulation)
+- Screenshots, very HQ videos, to manipulate masks and test.
 
 ## Tasks
 
@@ -21,5 +22,3 @@ Contact: @hasegaw at Twitter.
 ## Notes
 
 - Documentation, Wiki postings, For pull requests,  and commit logs, either English or Japanese are accepted. I'm very flexible for any inklings.
-
-
