@@ -14,7 +14,7 @@ While IkaLog is Japanese-based software, hasegaw (and other IkaLog developers) a
 - How we should switch multiple languages?
 - Update ikalog/constats.py
 - Some recoginition algorithms needs to be altered to specific version, or disabled. e.g. SplatFesta title recognition.
-- Translate comments, documentation IkaLog source into English
+- Translate comments in IkaLog source, and documentation into English
 
 ## Notes
 
