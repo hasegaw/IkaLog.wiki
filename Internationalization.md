@@ -1,6 +1,8 @@
 # Internationalization (i18n)
 
-While IkaLog is Japanese-based software, hasegaw (and other IkaLog developers) are flexible to support other language versions of Splatoon.
+While IkaLog is Japanese-based software as of today, hasegaw (and probably other IkaLog developers) are flexible to support other language versions of Splatoon - if developers are interested in expanding language support. In fact, more than 50% of Splatoon sales are non-Japanese version. I'd happy to expand this software to more people, according to Nintendo IR. 
+
+Contact: @hasegaw at Twitter.
 
 
 ## What we need
@@ -9,15 +11,15 @@ While IkaLog is Japanese-based software, hasegaw (and other IkaLog developers) a
 
 ## Tasks
 
-- Rename Japanese-dedicated mask datas to ja_* (or dig ja/ sub directory?)
+- Rename Japanese-dedicated mask data to ja_* (or dig ja/ sub directory?)
 - Move onto gettext (or better) I18N framework.
 - How we should switch multiple languages?
-- Update ikalog/constats.py
-- Some recoginition algorithms needs to be altered to specific version, or disabled. e.g. SplatFesta title recognition.
+- Update ikalog/constats.py to add key-text translation for specific language
+- Some recognition algorithms need to be altered to specific version, or disabled. E.g. SplatFesta title recognition.
 - Translate comments in IkaLog source, and documentation into English
 
 ## Notes
 
-- For pull requests and commit logs, either English or Japanese are accepted.
+- Documentation, Wiki postings, For pull requests,  and commit logs, either English or Japanese are accepted. I'm very flexible for any inklings.
 
 
