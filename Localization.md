@@ -22,6 +22,7 @@ Contact: @hasegaw at Twitter.
 - Update ikalog/constants.py to support local language
 - Dig masks/(lang)/ and add corresponding mask data into the directory
 - Some recognition algorithms need to be altered to specific version, or disabled. E.g. SplatFest title recognition.
+- Some recognition ML models need to be trained for specific version, or disabled. E.g. SplatFest title recognition, deadly_weapons (cause of death).
 
 ## L10N support - Core Tasks
 
