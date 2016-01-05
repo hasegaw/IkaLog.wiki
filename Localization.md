@@ -1,4 +1,4 @@
-# Internationalization (i18n)
+# Localization (l10n)
 
 While IkaLog is Japanese-based software as of today, hasegaw (and probably other IkaLog developers) are flexible to support other language versions of Splatoon - if developers are interested in expanding language support. In fact, more than 50% of Splatoon sales are non-Japanese version, according to Nintendo IR. I'd happy to expand this software to more people,and I18N support defintely expands IkaLog community. 
 
