@@ -80,3 +80,4 @@ To configure the device in IkaConfig.py:
     source.start_camera(1)     # Specify your device's number
 ````
 
+## GStream Capture
