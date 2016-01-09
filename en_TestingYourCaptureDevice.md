@@ -14,7 +14,7 @@ CVCapture is typical video capture method based on OpenCV VideoCapture feature. 
 * We found OpenCV VideoCapture feature is incompatible with some drivers. It means CVCapture cannot handle all of video capture devices.
 
 Tested with:
-- AVerMedia AVT-C825
+- AVerMedia AVT-C825 (needs StreamEngine software)
 
 ````
 (Windows)
