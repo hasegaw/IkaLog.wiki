@@ -4,6 +4,11 @@ IkaLog needs HDMI capture devices to handle Splatoon video in realtime. This art
 
 - This article does not apply to WinIkaLog (binary distribution).
 
+See also:
+- [[en_WiiUSetup]]
+- [[en_CaptureDevices]]
+
+
 ## CVCapture (Windows)
 
 CVCapture is typical video capture method based on OpenCV VideoCapture feature. This method has some limitations.
