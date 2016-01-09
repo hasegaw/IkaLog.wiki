@@ -5,7 +5,7 @@
 
 ## Create a symlink to samples directory
 
-It does work for MacOS X and Linux.
+It does work on MacOS X and Linux.
 
 ```
 dhcp44-82:IkaLog hasegaw$ mkdir  -p training/deadly_weapons
