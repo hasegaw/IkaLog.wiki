@@ -42,7 +42,8 @@ Mac環境の IkaLog との組み合わせ報告があったキャプチャ機器
 
 | 推奨 | メーカー | 型番 | 仕様 | 備考 |
 |----------|------|-----|----|----|
-| ★ | Black Magic<br>Design | [UltraStudio Mini Recorder](https://www.blackmagicdesign.com/jp/store/record-capture-playback/ultrastudiothunderbolt/W-DLUS-04) | 1080p30fps<br>1080i 60fps<br>720p 60fps | Thunderbolt 接続タイプ<br> AVFoundation Input を利用 |
+| ★ | Black Magic<br>Design | [UltraStudio Mini Recorder](https://www.blackmagicdesign.com/jp/store/record-capture-playback/ultrastudiothunderbolt/W-DLUS-04) | 1080p30fps<br>1080ip 60fps<br>720p 60fps | Thunderbolt 接続タイプ<br> AVFoundation Input を利用 |
+| ★ | Black Magic<br>Design | [Intensity Shuttle USB3.0](https://www.blackmagicdesign.com/jp/products/intensity) | 1080p30fps<br>1080p 30fps<br>720p 60fps | Thunderbolt 接続タイプ<br> AVFoundation Input を利用 |
 
 <br>
 ## IkaLog で使える HDMI キャプチャ機器の条件
