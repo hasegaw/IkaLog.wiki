@@ -71,7 +71,7 @@ dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_git
 dhcp44-82:IkaLog hasegaw$ open test_result.html
 ````
 
-## Adding samples
+## Adding more samples
 
 - You'll see samples in wrong groups. Add A FEW of the samples to training data, and retry the process. The recognition is performed with KNN (K Nearest-Neighor), so the other wrong samples will move to the correct group eventually.
 - Today the parameter K is hardcoded to 3, it means the data must have at least 3 samples per each group.
