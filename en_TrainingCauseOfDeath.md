@@ -7,6 +7,7 @@
 
 It does work for MacOS X and Linux.
 
+```
 dhcp44-82:IkaLog hasegaw$ mkdir  -p training/deadly_weapons
 dhcp44-82:IkaLog hasegaw$ ln -s ~/Dropbox/project_IkaLog/training/deadly_weapons/en_NA training/deadly_weapons/
 dhcp44-82:IkaLog hasegaw$ ls -l training/deadly_weapons/en_NA/
@@ -17,6 +18,7 @@ total 48
 -rw-r--r--@ 1 hasegaw  staff  1402 Jan  9 21:10 screwslosher.1.png
 -rw-r--r--@ 1 hasegaw  staff  1418 Jan  9 21:10 screwslosher.2.png
 -rw-r--r--@ 1 hasegaw  staff  1413 Jan  9 21:10 screwslosher.3.png
+````
 
 ## Rebuilding the data from samples
 
