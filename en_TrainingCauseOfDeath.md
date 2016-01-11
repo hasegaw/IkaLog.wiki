@@ -51,7 +51,7 @@ dhcp44-82:IkaLog hasegaw$ ls -l data/deadly_weapons.en_NA.model
 
 ````
 dhcp44-82:IkaLog hasegaw$ export IKALOG_LANG=en_NA
-dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_github8/training/deadly_weapons/
+dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_github8/training/deadly_weapons/en_NA/
 <h3>52gal (12)</h1>
 <!-- 52gal 0 --><img src=/Users/hasegaw/work/IkaLog_github8/training/deadly_weapons/ja/52gal.1.png>
 <!-- 52gal 0 --><img src=/Users/hasegaw/work/IkaLog_github8/training/deadly_weapons/ja/52gal.10.png>
@@ -68,7 +68,7 @@ dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_git
 
 The output is in HTML format. You can review the result, like as:
 ````
-dhcp44-82:IkaLog hasegaw$ export IKALOG_LANG=ja
+dhcp44-82:IkaLog hasegaw$ export IKALOG_LANG=en_NA
 dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_github8/training/deadly_weapons/en_NA/ > test_result.html
 dhcp44-82:IkaLog hasegaw$ open test_result.html
 ````
