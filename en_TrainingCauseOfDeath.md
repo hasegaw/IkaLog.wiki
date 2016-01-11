@@ -1,7 +1,7 @@
 # Training Cause of Death
 
 - We don't have good training tool yet. IkaLog.py will auto-generate if it can't load an existing model.
-- You'll need sorted samples in $IKALOG_BASE_DIRECTORY/training/deadly_weapoons/$IKALOG_LANG/
+- You'll need sorted samples in $IKALOG_BASE_DIRECTORY/training/deadly_weapons/$IKALOG_LANG/
 
 ## Create a symlink to samples directory
 
