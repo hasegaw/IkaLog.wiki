@@ -37,6 +37,8 @@ training/deadly_weapons/en_NA/herocharger_replica.3.png
 training/deadly_weapons/en_NA/screwslosher.1.png
 training/deadly_weapons/en_NA/screwslosher.2.png
 training/deadly_weapons/en_NA/screwslosher.3.png
+(etc.)
+Writing data/deadly_weapons.en_NA.model
 <ikalog.utils.matcher.IkaMatcher object at 0x10b6b40b8>: mask result_udemae.png: using ja version
 <ikalog.utils.icon_recoginizer.gearpower.GearPowerRecoginizer object at 0x10b6b40f0>: KNN Trained (1010 samples)
 ^CIkaLog: got signal 2
@@ -48,7 +50,7 @@ dhcp44-82:IkaLog hasegaw$ ls -l data/deadly_weapons.en_NA.model
 ## Check the results
 
 ````
-dhcp44-82:IkaLog hasegaw$ export IKALOG_LANG=ja
+dhcp44-82:IkaLog hasegaw$ export IKALOG_LANG=en_NA
 dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_github8/training/deadly_weapons/
 <h3>52gal (12)</h1>
 <!-- 52gal 0 --><img src=/Users/hasegaw/work/IkaLog_github8/training/deadly_weapons/ja/52gal.1.png>
@@ -67,7 +69,7 @@ dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_git
 The output is in HTML format. You can review the result, like as:
 ````
 dhcp44-82:IkaLog hasegaw$ export IKALOG_LANG=ja
-dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_github8/training/deadly_weapons/ > test_result.html
+dhcp44-82:IkaLog hasegaw$ python3 tools/sort_deadly_weapons.py ~/work/IkaLog_github8/training/deadly_weapons/en_NA/ > test_result.html
 dhcp44-82:IkaLog hasegaw$ open test_result.html
 ````
 
