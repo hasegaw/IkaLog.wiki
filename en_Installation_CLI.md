@@ -1,7 +1,7 @@
 # IkaLog CLI installation
 
-````
 Clone the IkaLog repository from GitHub
+````
 dhcp44-82:work hasegaw$ git clone git@github.com:hasegaw/IkaLog.git
 # If you prefer HTTPS rather than SSH, "git clone https://github.com/hasegaw/IkaLog.git"
 
@@ -33,17 +33,15 @@ drwxr-xr-x   3 hasegaw  staff    102 Oct 22 14:27 screenshots
 -rw-r--r--   1 hasegaw  staff   1893 Oct 22 14:27 setup.py
 drwxr-xr-x   8 hasegaw  staff    272 Oct 22 14:27 test
 drwxr-xr-x  10 hasegaw  staff    340 Oct 22 14:27 tools
-dhcp44-82:IkaLog hasegaw$
 ````
 
 Make a config file
 ````
 dhcp44-82:IkaLog hasegaw$ cp IkaConfig.py.sample IkaConfig.py
-
 dhcp44-82:IkaLog hasegaw$ vim IkaConfig.py
 ````
 
-Sample o IkaConfig.py for Developpers
+Sample of IkaConfig.py for Developers
 ````
 import sys
 
