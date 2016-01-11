@@ -1,4 +1,4 @@
-# GitHubからのIkaLog導入
+# IkaLog CLI installation
 
 ````
 Clone the IkaLog repository from GitHub
