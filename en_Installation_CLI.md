@@ -1,5 +1,8 @@
 # IkaLog CLI installation
 
+NOTE: Before this procedure, install Python3 in your environment. See [[en_Home]] for applicable procedures.
+
+
 Clone the IkaLog repository from GitHub
 ````
 dhcp44-82:work hasegaw$ git clone git@github.com:hasegaw/IkaLog.git
