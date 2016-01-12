@@ -1,4 +1,5 @@
 # IkaLog Wiki - English pages
+- [[en_WinIkaLog]] - How to run Win32 binary distribution of IkaLog (aka WinIkaLog)
 
 - [[en_CaptureDevices]] - list of HDMI capture devices reported by users.
 - [[en_WiiUSetup]] - WiiU Setup for IkaLog
