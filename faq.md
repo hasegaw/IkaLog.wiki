@@ -20,7 +20,7 @@ Mac 上では現状 homebrew などを利用して Python+OpenCV他の環境を�
 
 Windowsの場合はDirectShowフィルタドライバ(32bit)を持ったHDMIキャプチャデバイスを組み合わせて利用できます。細かいことはよくワカリマセン、ということであれば[HDMI キャプチャデバイスの選び方](CaptureDevices) にあるリストから選んだりしてください。
 
-MacOS Xの場合はAVFoundationを介してアクセスできるHDMIキャプチャデバイスに対応していますが、現状対応できているものは BlackMagic Design の UltraMini Studio Recorder のみです（Intensity Shuttleも手元にありますが、動作実績はありません。開発者が手元で試した上で「動かせていません」）。IkaLog + MacOS X の組み合わせで利用したければ UltraStudio Mini Recorder を入手してください。
+MacOS Xの場合はAVFoundationを介してアクセスできるHDMIキャプチャデバイスに対応していますが、現状対応できているものは BlackMagic Design の UltraMini Studio Recorder, Intensity Shuttle (USB3.0) のみです。自分で苦労せずに IkaLog + MacOS X の組み合わせで利用したければ このどちらかを入手してください。
 
 もちろんあなたが自分で、 AVFoundation をつかってキャプチャしたデータを Objective-C およびC言語のクラスでラップし、 IkaLog がつかっている Python 上の NumPy に画像データを入力できるプログラムを書けるのなら止めませんし、挑戦されるのであれば、 Pull Request に期待しています。
 
