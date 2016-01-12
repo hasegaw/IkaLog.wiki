@@ -31,12 +31,13 @@ USB3.0 のキャプチャデバイスを新規購入する場合は、コンピ�
 |   | BlackMagic Design | Intensity Pro | 720p 59.94fps <br> 1080i 59.94fps | デバイス名 "Decklink Video Capture" <br> PCIe 接続タイプ <br> アマレコLive!経由 |
 |   | BlackMagic Design | Intensity Shuttle USB3.0 | 720p 59.94fps <br> 1080i 59.94fps | デバイス名 "Decklink Video Capture" <br> USB3.0 接続タイプ <br> アマレコLive!経由 |
 |  | マイコンソフト | [X-CAPTURE 1](http://www.micomsoft.co.jp/xcapture-1.htm) | 1080p 60fps | デバイス名 "???(TBD)" <br> USB 3.0 接続タイプ <br> Twitter 上でアマレコ経由？の動作報告あり |
-|  | サンコー | [HDMVC4UC](http://www.thanko.jp/product/1526.html#introduction) | 1080p 30fps | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
-|  | CELSUS | [REGIA ONE](http://www.celsus.co.jp/regia/regia1.html) | 1080i | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
 |  | ドリキャプ | [HC-HD1](http://www.drecap.com/DC-HD1BJ.html) | 720p 30fps | PCIe 拡張カードタイプ <br> デバイス名 "7160 HD Capture (Path1)" <br> IkaLog 開発に利用|
 |  | SKNET | [SK-MVXU3R](http://www.sknet-web.co.jp/product/mvxu3r/) | 1080p 60fps | デバイス名 "MonsterX U3.0R Capture" <br> USB 3.0 接続タイプ <br> IkaLog 開発に利用 <br> アマレコを介して接続確認 |
 |  | SKNET | [SK-MVX3A](http://www.sknet-web.co.jp/product/mvx3a/) | 1080p 24fps | PCIe 拡張カードタイプ <br> デバイス名 "SKNET MonsterX3 HD Capture (Path0)" <br> Twitter上で動作報告あり |
-|  | SKNET | [SK-MVX3](http://www.sknet-web.co.jp/product/mvx3/) | 1080p 24fps | PCIe 拡張カードタイプ <br> デバイス名 "SKNET MonsterX3 HD Capture (Path0)" <br> 入力画像が全体的に明るめの傾向 |
+| △ | SKNET | [SK-MVX3](http://www.sknet-web.co.jp/product/mvx3/) | 1080p 24fps | PCIe 拡張カードタイプ <br> デバイス名 "SKNET MonsterX3 HD Capture (Path0)" <br> 入力画像が全体的に明るめの傾向 |
+| × | サンコー | [HDMVC4UC](http://www.thanko.jp/product/1526.html#introduction) | 1080p 30fps | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
+| × | CELSUS | [REGIA ONE](http://www.celsus.co.jp/regia/regia1.html) | 1080i | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
+| ×  | CELSUS | [REGIA TWO](http://www.celsus.co.jp/regia/regia2.html) | 1080i | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
 <br>
 
 Mac環境の IkaLog との組み合わせ報告があったキャプチャ機器を紹介します。
