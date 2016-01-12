@@ -6,10 +6,8 @@ IkaLog is Python-based software. This page describes how to install Python 3.x t
 - This procedure assumes Python 3.4.3, but IkaLog should work with Python 3.5 either. Of course you'll need to find corresponding prerequisites.
 - 32bit version of Python is strongly suggested, since some capture devices doesn't provide DirectShow support for x64 applications.
 
-## インストール先ディレクトリの作成
-
-コマンドプロンプト(cmd.exe)を起動し、下記コマンドを実行
-
+## Dig an installation directory
+Open Command Prompt (cmd.exe) and do:
 ````
 mkdir c:\IkaLog
 mkdir c:\IkaLog\archives
