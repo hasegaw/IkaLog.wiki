@@ -4,7 +4,7 @@ While IkaLog is Japanese-based software as of today, hasegaw (and probably other
 
 Documentation, Wiki postings, For pull requests,  and commit logs, either English or Japanese are accepted. I'm very flexible for any inklings.
 
-Contact: @hasegaw at Twitter.
+Contact: @hasegaw at Twitter. Note - original IkaLog team won't localize the software for you. Localization should be done and tested by the local users.
 
 ## What we need
 
