@@ -39,9 +39,10 @@ Contact: @hasegaw at Twitter.
 ### Determine the IKALOG_LANG code
 
 IkaLog uses environment variable IKALOG_LANG to switch localized contents. It is used to find localized files, and lookup localized text names. 
-
-|Japanese version|ja|
-|English (North America) version|en_NA|
+| version | code |
+|----|-----|
+| Japanese version | ja |
+| English (North America) version | en_NA |
 
 Consult with IkaLog core developers.
 
