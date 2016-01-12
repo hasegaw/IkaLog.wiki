@@ -33,3 +33,36 @@ Contact: @hasegaw at Twitter.
 ## Notes
 
 - Documentation, Wiki postings, For pull requests,  and commit logs, either English or Japanese are accepted. I'm very flexible for any inklings.
+
+## Localization procedures
+
+### Determine the IKALOG_LANG code
+
+IkaLog uses environment variable IKALOG_LANG to switch localized contents. It is used to find localized files, and lookup localized text names. 
+
+|Japanese version|ja|
+|English (North America) version|en_NA|
+
+Consult with IkaLog core developers.
+
+### Add mask data
+
+- IkaLog uses mask images (and more data) to recognize the scenes. Look into masks/en/* to find out what kind of data is needed.
+- Dig a folder masks/$IKALOG_LANG/
+- Add masks to the folder.
+
+### Add locale files
+
+- IkaLog is based on gettext. Look into locale/ja/* to find out how to localize.
+
+### Code modifications needed
+
+Some of the code needs modification.
+- SplatFest title recognition
+- Cause of Death recognition
+
+### Training ML data
+
+IkaLog needs language-specific machine-learning data.
+- Cause of Death - [[en_TrainingCauseOfDeath]]
+- SplatFest titles
