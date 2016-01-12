@@ -58,8 +58,8 @@ Consult with IkaLog core developers.
 ### Code modifications needed
 
 Some of the code needs modification.
-- SplatFest title recognition
-- Cause of Death recognition
+- SplatFest title recognition - needs a language-specific the recognition strategiy
+- Cause of Death recognition - the coordinates for clipping the glyph if specific to Splatoon version.
 
 ### Training ML data
 
