@@ -1,0 +1,60 @@
+# Installing Python3 on Windows
+
+IkaLog is Python-based software. This page describes how to install Python 3.x to run IkaLog.
+
+- The prodecure assumes you'll install Python 3.4 on c:\IkaLog\python34\
+- This procedure assumes Python 3.4.3, but IkaLog should work with Python 3.5 either. Of course you'll need to find corresponding prerequisites.
+- 32bit version of Python is strongly suggested, since some capture devices doesn't provide DirectShow support for x64 applications.
+
+## インストール先ディレクトリの作成
+
+コマンドプロンプト(cmd.exe)を起動し、下記コマンドを実行
+
+````
+mkdir c:\IkaLog
+mkdir c:\IkaLog\archives
+````
+
+## Install Python 3.4.3
+
+Grab Python 3.4.3 installer packages
+````
+https://www.python.org/downloads/release/python-343/
+https://www.python.org/ftp/python/3.4.3/python-3.4.3.msi
+````
+
+Install the installer package to the folder below:
+````
+C:\IkaLog\Python34
+````
+
+## Install OpenCV 3.0, and Numpy
+
+Download Numpy and OpenCV 3.0 packages from the web site below.
+````
+http://www.lfd.uci.edu/~gohlke/pythonlibs/
+````
+
+Files to download:
+* numpy‑1.9.3+mkl‑cp34‑none‑win32.whl
+* opencv_python‑3.0.0‑cp34‑none‑win32.whl
+
+Note: cp34 indicates the package is built for CPython 3.4. win32 indicates it is 32bit version.
+
+## Install Python modules
+
+````
+cd c:\IkaLog\Python34\Scripts
+pip install "C:\IkaLog\Archives\numpy-1.9.3+mkl-cp34-none-win32.whl"
+pip install "C:\IkaLog\Archives\opencv_python-3.0.0-cp34-none-win32.whl"
+pip install slackweb
+pip install fluent-logger
+pip install requests-oauthlib
+pip install urllib3
+pip install u-msgpack-python
+pip install Pillow
+pip install tornado
+````
+
+## More installation tasks
+Find and install PyYAML and wxPython 3.x if you want to run IkaUI.py.
