@@ -28,7 +28,8 @@ USB3.0 のキャプチャデバイスを新規購入する場合は、コンピ�
 | 推奨 | メーカー | 型番 | 仕様 | 備考 |
 |----------|------|-----|----|----|
 | ★ | AVerMedia | [AVT-C875](http://www.avermedia.co.jp/product_swap/avt-c875.html) | 1080p 60fps | USB 2.0 接続タイプ <br> Stream Engine のインストールが必要。ビットレート 60.0Mbps に指定 <br> デバイス名 "LGP Stream Engine" <br> ハードウェア MPEG エンコーダ搭載機 <br> 利用例  [AVT-C875でスプラトゥーンをキャプチャしてみたメモ(IkaLogとWebRTC)](http://mzsm.me/2015/09/23/hdmi-capture-avt-c875/)|
-|   | BlackMagic Design | Intensity Pro | 720p 59.94fps <br> 1080i 59.94fps | デバイス名 "Decklink Video Capture" <br> PCIe 接続タイプ |
+|   | BlackMagic Design | Intensity Pro | 720p 59.94fps <br> 1080i 59.94fps | デバイス名 "Decklink Video Capture" <br> PCIe 接続タイプ <br> アマレコLive!経由 |
+|   | BlackMagic Design | Intensity Shuttle USB3.0 | 720p 59.94fps <br> 1080i 59.94fps | デバイス名 "Decklink Video Capture" <br> USB3.0 接続タイプ <br> アマレコLive!経由 |
 |  | マイコンソフト | [X-CAPTURE 1](http://www.micomsoft.co.jp/xcapture-1.htm) | 1080p 60fps | デバイス名 "???(TBD)" <br> USB 3.0 接続タイプ <br> Twitter 上でアマレコ経由？の動作報告あり |
 |  | サンコー | [HDMVC4UC](http://www.thanko.jp/product/1526.html#introduction) | 1080p 30fps | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
 |  | CELSUS | [REGIA ONE](http://www.celsus.co.jp/regia/regia1.html) | 1080i | PCIe 拡張カードタイプ <br> デバイス名 "???(TBD)" <br> 入力画像にズレあり(左に2px)。 offset パラメータ = (2,0) |
