@@ -3,7 +3,7 @@
 - [[en_CaptureDevices]] - list of HDMI capture devices reported by users.
 - [[en_WiiUSetup]] - WiiU Setup for IkaLog
 
-## Instaling IkaLog from Source
+## Instaling IkaLog from the source
 
 - [[en_PythonInstallation_Win]] - How to install Python and its modules on Windows
 - [[en_PythonInstallation_Mac]] - How to install Python and its modules on Mac
