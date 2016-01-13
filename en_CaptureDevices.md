@@ -8,8 +8,8 @@
 |----------|------|-----|----|----|
 | * | AVerMedia | [AVT-C875](http://www.avermedia.co.jp/product_swap/avt-c875.html) | 1080p 60fps | USB 2.0 <br> Needs Stream Engine. Set bitrate to highest as possible <br> Device "LGP Stream Engine" <br> HW-based H.264 Encoder |
 |   | BlackMagic Design | Intensity Pro | 720p 59.94fps <br> 1080i 59.94fps | Device "Decklink Video Capture" <br> PCIe card |
-|   | BlackMagic Design | Intensity Shuttle USB3.0 | 720p 59.94fps <br> 1080i 59.94fps | AmarecLive! software (available in Japan) needed |
-|  | SKNET | [SK-MVXU3R](http://www.sknet-web.co.jp/product/mvxu3r/) | 1080p 60fps | デバイス名 "MonsterX U3.0R Capture" <br> USB 3.0 <br> an IkaLog developer has one <br> AmarecLive! software (available in Japan) needed |
+|   | BlackMagic Design | Intensity Shuttle USB3.0 | 720p 59.94fps <br> 1080i 59.94fps | Use DirectShow Input (IkaLog CLI only) <br> or via AmarecLive! |
+|  | SKNET | [SK-MVXU3R](http://www.sknet-web.co.jp/product/mvxu3r/) | 1080p 60fps | デバイス名 "MonsterX U3.0R Capture" <br> USB 3.0 <br> an IkaLog developer has one <br> Use DirectShow Input (IkaLog CLI only) <br> or via AmarecLive! |
 |  | SKNET | [SK-MVX3A](http://www.sknet-web.co.jp/product/mvx3a/) | 1080p 24fps | PCIe card <br> device "SKNET MonsterX3 HD Capture (Path0)" <br> Reported on Twitter |
 |  | SKNET | [SK-MVX3](http://www.sknet-web.co.jp/product/mvx3/) | 1080p 24fps | PCIe card <br> device "SKNET MonsterX3 HD Capture (Path0)" <br> Weird color range |
 <br>
