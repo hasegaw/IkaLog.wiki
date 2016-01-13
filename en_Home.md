@@ -21,5 +21,9 @@
 
 - [[en_GatheringTestMovies]] - FFMPEG usage
 
+## IkaLog Related projects
+
+- [hasegaw/videoInput](https://github.com/hasegaw/videoInput) - fork of VideoInput library (static DLL version) for Windows platform.
+- [hasegaw/avfoundation_input](https://github.com/hasegaw/avfoundation_input) - AVFoundation library for C, with Python3 binding, for MacOS X platform.
 
 
