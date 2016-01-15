@@ -90,6 +90,7 @@ if __name__ == "__main__":
 If you have IkaConfig.py above, you can process a movie from Dropbox:
 
 ````
+dhcp44-82:IkaLog_github hasegaw$ export PYTHONPATH=.
 dhcp44-82:IkaLog_github hasegaw$ python3 IkaLog.py https://dl.dropboxusercontent.com/u/14421778/IkaLog/ikalog_sample.mp4
 ````
 
