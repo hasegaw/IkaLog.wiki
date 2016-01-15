@@ -22,6 +22,7 @@ Tested with:
 
 ````
 (Windows)
+P:\IkaLog> SET PYTHONPATH=.
 P:\IkaLog>python ikalog\inputs\win\directshow.py
 
 ***** VIDEOINPUT LIBRARY - 0.2000 - TFW2013 *****
