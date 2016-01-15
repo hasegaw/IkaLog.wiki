@@ -87,7 +87,7 @@ if __name__ == "__main__":
 
 ## Configuring PYTHONPATH
 
-The core part is IkaLog is implemented as ikalog Python module. To let python find your ikalog module in current directory("."), you need to specify PYTHONPATH as bellow.
+The core part is IkaLog is implemented as ikalog Python module. IkaLog, and IkaUI should find the modules but you need to specify PYTHONPATH as below, so that python find your ikalog module in current directory("."). This allows to import ikalog.* namespaces in your Python commandline.
 
 Windows:
 ````
