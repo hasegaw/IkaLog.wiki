@@ -85,6 +85,20 @@ if __name__ == "__main__":
     print(obj.config())
 ````
 
+## Configuring PYTHONPATH
+
+The core part is IkaLog is implemented as ikalog Python module. To let python find your ikalog module in current directory("."), you need to specify PYTHONPATH as bellow.
+
+Windows:
+````
+> SET PYTHONPATH=.
+````
+MacOS X (bash):
+````
+dhcp44-82:IkaLog_github hasegaw$ export PYTHONPATH=.
+````
+
+
 ## Process a sample video in dropbox
 
 If you have IkaConfig.py above, you can process a movie from Dropbox:
