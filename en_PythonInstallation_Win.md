@@ -4,7 +4,7 @@ IkaLog is Python-based software. This page describes how to install Python 3.x t
 
 - The prodecure assumes you'll install Python 3.4 on c:\IkaLog\python34\
 - This procedure assumes Python 3.4.3, but IkaLog should work with Python 3.5 either. Of course you'll need to find corresponding prerequisites.
-- 32bit version of Python is strongly suggested, since some capture devices don't provide DirectShow support for x64 applications.
+- 32BIT VERSION OF PYTHON & OPENCV BINARY IS STRONGLY SUGGESTED, since some capture devices don't provide DirectShow support for x64 applications. videoinput.dll in IkaLog/lib/ is also compiled for x32 version of Python.
 
 ## Dig an installation directory
 Open Command Prompt (cmd.exe) and do:
