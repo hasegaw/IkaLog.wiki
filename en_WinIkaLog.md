@@ -19,7 +19,7 @@ In addition, IkaLog can also save screenshots of the scoreboard, post messages t
 
 Configure the two parameters:
 - Set the resolution to HDMI 720p. OTHER MODES ARE NOT SUPPORTED.
-- Set the screen size to maximum. It's the default, but you may have changed this. If it's not configured correctly, you'll see black margins in WinIkaLog Preview.
+- Set the screen size to maximum. It's the default, but you may have changed it. If it's not configured correctly, you'll see black margins in WinIkaLog Preview.
 
 ![ex](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
 
@@ -28,14 +28,14 @@ Before starting WinIkaLog, test the video capture device in 1280x720.
 
 ## Obtaining WinIkaLog
 
-Find the latest WinIkaLog from the site below.
+Download the latest WinIkaLog binary from the site below.
 
 <https://dl.dropboxusercontent.com/u/14421778/IkaLog/download.html>
 
 
 #### Capture through AmarecTV
 
-AmarecTV is useful for preview, recording, and distributing the stream to several applications. IkaLog can also receive the stream from Amarec's Live feature. To enable the Live feature:
+AmarecTV is useful for previewing, recording, and distributing the stream to several applications. IkaLog can also receive the stream from Amarec's Live feature. To enable the Live feature:
 
 - Enable the Live feature in preferences
 - Set the framerate to 30fps
@@ -53,45 +53,42 @@ Extract all files from the ZIP file. Run WinIkaLog_en_NA.BAT to run WinIkaLog fo
 Click "Options" button and configure those settings.
 
 - Input: Select your video source
-- Screenshot: Enable auto Screenshot
+- Screenshot: Enable automatic screenshots of the scoreboard
 
 Once you have changed the configuration, press Apply button to apply the configuration. Once you've applied the configuration, restarting WinIkaLog is strongly suggested.
 
-### First play
+### First run
 
-- Check if your preview window shows WiiU video.
-- Check if your preview doesn't have black margin.
-- Check if your configuration in Options tab.
+- Make sure your preview window shows the input from your Wii U.
+- Make sure your preview doesn't have any black margins.
+- Check your configuration in the Options tab.
 
-If you passed, it's time to play.
-Play the Splatoon game.
+If everything looks good, it's time to play Splatoon.
 
 
 ## FAQ
 
-### WinIkaLog preview have the video, but it works nothing during the play.
+### WinIkaLog preview shows the video, but nothing works while playing...
 
-Review your WiiU configuration if you already had WiiU video in WinIkaLog preview.
+Review your Wii U configuration if you already had Wii U video showing in the WinIkaLog preview.
 
-### IkaLog crashed my PC
+### IkaLog crashed my PC!
 
-IkaLog is just an application. Technically IkaLog runs on user-mode, it means the software is under control of the operating systems, such as Windows and Mac OS X, and it's quite hard to make your system crash actually. In most cases, video capture framework in the OS, and/or device drivers are the root cause of the crash. We have nothing able to do with it and suggest you contact with its manufacturers.
+IkaLog is just an application. Technically IkaLog runs on user-mode, it means the software is under control of the operating system, such as Windows and Mac OS X, and it's actually quite hard to make your system crash. In most cases, the video capture framework in the OS and/or device drivers are the root cause of the crash. We are unable to do anything about it, and suggest you contact your computer's manufacturer.
 
-### IkaLog causes Application Error when I try to close
+### IkaLog causes an Application Error when I try to close it!
 
 It's under investigation but also harmless.
 
+### IkaLog fails to recognize my weapon/rank/level/kills/deaths!
 
-### IkaLog fails to recognize the data.
+IkaLog has been tested by Japanese users for months and proved its great accuracy to recognize Weapons, Rank, Level, and K/Ds. The en_NA localization team also did great work. If IkaLog is having trouble recognizing these things a lot, something is probably wrong with your setup.
 
-IkaLog are tested by Japanese users for months and proofed its great
-accuracy to recognize Weapons, Rank, Level, and K/Ds. en_NA localization team also did a great work. If mis-recoginiton frequently happens, it insists something is wrong in your setup.
-
-If you are really sure there are IkaLog bugs, contact to development team at below:
+If you are really sure there are bugs in the software, contact the development team below:
 
  https://github.com/hasegaw/IkaLog/issues
 
-You will need to provide us enough information to isolate the issue.
+You will need to provide us enough information to reproduce and isolate the issue.
 
 
 
