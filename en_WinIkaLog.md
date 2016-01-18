@@ -21,8 +21,11 @@ Configure the two parameters:
 - Set the resolution to HDMI 720p. OTHER MODES ARE NOT SUPPORTED.
 - Set the screen size to maximum. It's the default, but you may have changed it. If it's not configured correctly, you'll see black margins in WinIkaLog Preview.
 
-![margins](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
+This is not good:  
+![black_margins](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan2.png)
 
+This is what you want:  
+![no_black_margins](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
 
 Before starting WinIkaLog, test the video capture device in 1280x720.
 
@@ -56,7 +59,7 @@ Now that the software is calibrated, close the HOME menu and start playing the g
 
 If it was not able to calibrate, check the resolution of your video input, and make sure that no other window is covering the preview window when you are calibrating.
 
-Keep in mind that when using realtime desktop capture, your notifications from Steam and other messaging applications may be visible, so close them for now.
+Keep in mind that when using realtime desktop capture, your notifications from Steam and other messaging applications may be visible, so close them while recording.
 
 ## Running WinIkaLog
 
@@ -107,7 +110,7 @@ Once you've entered everything correctly, you can test it by using the "Test" bu
 
 #### Example
 
-This is what a Twitter post will look like.
+This is what a Twitter post will look like:
 
 ![twitter_example](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/Twitter_IkaLog.png)
 
@@ -122,6 +125,8 @@ You can also integrate a Slack bot to post match results into a Slack chat.
 #### Setting it up
 
 ![slack_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Slack.png)
+
+All you need to do is enter the WebHook API URL into IkaLog, and enter the bot's name. Check the box if you want a screenshot of the scoreboard attached to the message, and you're done.
 
 #### Example
 
@@ -140,6 +145,8 @@ Please note that while the accuracy of recognizing weapons and scores is reasona
 ![stat.ink_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_statink.png)
 
 All you have to do is go to your account on stat.ink, get your API Key, and paste it into the "stat.ink" page on the "Options" page. Then hit Apply.
+
+Make sure the "Post game results to stat.ink" box is checked, otherwise nothing will be posted. If you want to try out some of the experimental Ranked Mode features, check those as well, but keep in mind that they are still in development and may be buggy.
 
 ## FAQ
 
