@@ -21,7 +21,7 @@ Configure the two parameters:
 - Set the resolution to HDMI 720p. OTHER MODES ARE NOT SUPPORTED.
 - Set the screen size to maximum. It's the default, but you may have changed it. If it's not configured correctly, you'll see black margins in WinIkaLog Preview.
 
-![ex](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
+![margins](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
 
 
 Before starting WinIkaLog, test the video capture device in 1280x720.
@@ -41,7 +41,7 @@ AmarecTV is useful for previewing, recording, and distributing the stream to sev
 - Set the framerate to 30fps
 - Set the output resolution to 1280x720
 
-![Input](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/AmarecLive.png)
+![amarectv](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/AmarecLive.png)
 
 
 #### Capture from your desktop (Realtime desktop capture)
@@ -70,7 +70,7 @@ Click "Options" button and configure those settings.
 - Screenshot: Enable automatic screenshots of the scoreboard
 - CSV and JSON output: These output text files containing the scoreboard, map, and mode data of the processed games
 
-Once you have changed the configuration, press Apply button to apply the configuration. Once you've applied the configuration, restarting WinIkaLog is strongly suggested.
+Once you have changed the configuration, press Apply button to apply the configuration. Once you've applied the configuration, it's strongly suggested that you restart WinIkaLog before proceeding.
 
 ### First run
 
@@ -79,6 +79,38 @@ Once you have changed the configuration, press Apply button to apply the configu
 - Check your configuration in the Options tab.
 
 If everything looks good, it's time to play Splatoon.
+
+
+### Twitter Integration
+
+You can set up IkaLog to post a screenshot of your scoreboard to Twitter at the end of every game.
+
+![twitter](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Twitter.png)
+
+#### Setting it up
+
+
+
+#### Testing it
+
+Once you've entered everything correctly, you can test it by using the "Test" button. Make sure you press "Apply" before you test posting.
+
+#### Example
+
+This is what a Twitter post will look like.
+
+![twitter_example](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/Twitter_IkaLog.png)
+
+#### Security Notice
+
+Your Twitter authentication details will be stored in plain text in the IkaConfig.yaml file. **Do not share this file!**
+
+### Slack Integration
+
+#### Example
+
+### stat.ink Integration
+
 
 
 ## FAQ
