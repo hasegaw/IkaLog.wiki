@@ -1,6 +1,6 @@
 # WinIkaLog Starting Guide
 
-![WinIkaLog](images/IkaUI.png)
+![WinIkaLog](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI.png)
 
 ## What I can do with IkaLog?
 
@@ -22,7 +22,7 @@ Configure the two parameters:
 - Set the resolution to HDMI 720p. OTHER MODES ARE NOT SUPPORTED.
 - Set the screen size to maximum. It's the default, but you may have modified the preferences. If it's not configured correctly, you'll see black margin in WinIkaLog Preview.
 
-![ex](images/IkaUI_Overscan1.png)
+![ex](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
 
 
 Before starting WinIkaLog, Test the video capture device in 1280x720.
@@ -42,7 +42,7 @@ AmarecTV is useful for preview, recording, and distributing the stream to severa
 - Set the framerate to 30fps
 - Set the output resolution to 1280x720
 
-![Input](images/AmarecLive.png)
+![Input](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/AmarecLive.png)
 
 
 ## Running WinIkaLog
