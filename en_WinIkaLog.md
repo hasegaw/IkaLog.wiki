@@ -44,6 +44,20 @@ AmarecTV is useful for previewing, recording, and distributing the stream to sev
 ![Input](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/AmarecLive.png)
 
 
+#### Capture from your desktop (Realtime desktop capture)
+
+Another way to input your video to IkaLog is by recording your screen. You can use this with a preview window of OBS or Elgato's Game Capture software if your capture card isn't compatible with AmarecTV.
+
+Make sure your software is set to show the preview at 100% or 1:1, and that it is set to 1280x720.
+
+With your Wii U connected and the preview window open, open the HOME menu. Make sure the preview window isn't covered by any other window. In WinIkaLog, ensure "realtime desktop capture" is selected as the input source, then press "Calibrate" with the HOME menu visible. If it worked, the command prompt window in the background should say the calibration was a success, and the "Preview" page in WinIkaLog should show only the HOME menu from your video input.
+
+Now that the software is calibrated, close the HOME menu and start playing the game. Everything should function as expected now.
+
+If it was not able to calibrate, check the resolution of your video input, and make sure that no other window is covering the preview window when you are calibrating.
+
+Keep in mind that when using realtime desktop capture, your notifications from Steam and other messaging applications may be visible, so close them for now.
+
 ## Running WinIkaLog
 
 Extract all files from the ZIP file. Run WinIkaLog_en_NA.BAT to run WinIkaLog for North American copies of the game.
@@ -54,6 +68,7 @@ Click "Options" button and configure those settings.
 
 - Input: Select your video source
 - Screenshot: Enable automatic screenshots of the scoreboard
+- CSV and JSON output: These output text files containing the scoreboard, map, and mode data of the processed games
 
 Once you have changed the configuration, press Apply button to apply the configuration. Once you've applied the configuration, restarting WinIkaLog is strongly suggested.
 
