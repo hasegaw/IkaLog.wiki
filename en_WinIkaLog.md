@@ -85,11 +85,9 @@ If everything looks good, it's time to play Splatoon.
 
 You can set up IkaLog to post a screenshot of your scoreboard to Twitter at the end of every game.
 
-![twitter](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Twitter.png)
-
 #### Setting it up
 
-
+![twitter_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Twitter.png)
 
 #### Testing it
 
@@ -107,11 +105,29 @@ Your Twitter authentication details will be stored in plain text in the IkaConfi
 
 ### Slack Integration
 
+You can also integrate a Slack bot to post match results into a Slack chat.
+
+#### Setting it up
+
+![slack_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Slack.png)
+
 #### Example
+
+It will look like this when configured properly:
+
+![slack_example](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/Slack_IkaLog.png)
 
 ### stat.ink Integration
 
+[stat.ink](https://stat.ink/) is a website for tracking statistics from your Splatoon matches, like your favorite weapon, and overall games won and lost. IkaLog can upload data directly to stat.ink as soon as your game finishes.
 
+Please note that while the accuracy of recognizing weapons and scores is reasonably good, it's not 100% perfect.
+
+#### Setting it up
+
+![stat.ink_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_statink.png)
+
+All you have to do is go to your account on stat.ink, get your API Key, and paste it into the "stat.ink" page on the "Options" page. Then hit Apply.
 
 ## FAQ
 
