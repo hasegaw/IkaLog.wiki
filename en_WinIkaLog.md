@@ -2,34 +2,33 @@
 
 ![WinIkaLog](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI.png)
 
-## What I can do with IkaLog?
+## What can I do with IkaLog?
 
 IkaLog (means Squid-Log in Japanese) is third-party software to support Nintendo's Splatoon game players.
 
-IkaLog recognizes game situation through HDMI video capture devices, and output battle logs automatically.
-In addition, IkaLog has more features, such as saving scordboard screenshots, Post messages to Twitter and Slack, and controlling video recorder softwares!
+IkaLog recognizes what's happening in the game through HDMI video capture devices, and outputs battle logs automatically.  
+In addition, IkaLog can also save screenshots of the scoreboard, post messages to Twitter/Slack, and record your gameplay with OBS!
 
-
-## What I need to run IkaLog?
+## What do I need to run IkaLog?
 
 - You need a video capture device that grab HDMI (or D4) video.
-- You need a HDMI splitter device to connect to both of TV and the capture device. (Some capture devices may have passthrough mode. In this case you don't need a HDMI spitter)
+- You need a HDMI splitter device to connect to both the TV and the capture device to the Wii U. (Some capture devices may have a passthrough mode. In this case you don't need a HDMI spitter)
 - HDMI cables to connect the devices
 
-## What I need to configure my WiiU to run IkaLog?
+## What do I need to configure on my Wii U to run IkaLog?
 
 Configure the two parameters:
 - Set the resolution to HDMI 720p. OTHER MODES ARE NOT SUPPORTED.
-- Set the screen size to maximum. It's the default, but you may have modified the preferences. If it's not configured correctly, you'll see black margin in WinIkaLog Preview.
+- Set the screen size to maximum. It's the default, but you may have changed this. If it's not configured correctly, you'll see black margins in WinIkaLog Preview.
 
 ![ex](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Overscan1.png)
 
 
-Before starting WinIkaLog, Test the video capture device in 1280x720.
+Before starting WinIkaLog, test the video capture device in 1280x720.
 
 ## Obtaining WinIkaLog
 
-Find the latest WinIkaLog from the distribution site below.
+Find the latest WinIkaLog from the site below.
 
 <https://dl.dropboxusercontent.com/u/14421778/IkaLog/download.html>
 
@@ -47,7 +46,7 @@ AmarecTV is useful for preview, recording, and distributing the stream to severa
 
 ## Running WinIkaLog
 
-Extract all files from the ZIP package. Run WinIkaLog_en_NA.BAT to run WinIkaLog, as North America version in English.
+Extract all files from the ZIP file. Run WinIkaLog_en_NA.BAT to run WinIkaLog for North American copies of the game.
 
 ### Configure the video source
 
@@ -56,9 +55,7 @@ Click "Options" button and configure those settings.
 - Input: Select your video source
 - Screenshot: Enable auto Screenshot
 
-Once you have changed the configuration, press Apply button to apply the
-configuration. Once applied the configuration, restarting WinIkaLog is
-strongly suggested.
+Once you have changed the configuration, press Apply button to apply the configuration. Once you've applied the configuration, restarting WinIkaLog is strongly suggested.
 
 ### First play
 
