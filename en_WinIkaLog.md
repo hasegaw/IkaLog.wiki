@@ -89,6 +89,18 @@ You can set up IkaLog to post a screenshot of your scoreboard to Twitter at the 
 
 ![twitter_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Twitter.png)
 
+Open the "Twitter" page under the "Options" page. Click the "Connect to Twitter" button, and copy the URL. Go to that URL in your browser, and log in with your Twitter account to allow IkaLog to post for you.
+
+It will return an Access Token and an Access Token Secret. Enter these into their respective boxes in IkaLog.
+
+Check off any additional options you may want at this time, then press Apply.
+
+#### Using your own ConsumerSecret/ConsumerKey
+
+If you wish to use your own keys, you may do so by selecting the "Use your own Consumer Key" radio button in IkaLog.
+
+https://dev.twitter.com/
+
 #### Testing it
 
 Once you've entered everything correctly, you can test it by using the "Test" button. Make sure you press "Apply" before you test posting.
