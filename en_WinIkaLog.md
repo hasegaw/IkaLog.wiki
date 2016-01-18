@@ -1,6 +1,6 @@
 # WinIkaLog Starting Guide
 
-![Input](images/IkaUI.png)
+![WinIkaLog](images/IkaUI.png)
 
 ## What I can do with IkaLog?
 
