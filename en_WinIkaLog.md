@@ -12,8 +12,8 @@ In addition, IkaLog can also save screenshots of the scoreboard, post messages t
 ## What do I need to run IkaLog?
 
 - You need a video capture device that grab HDMI (or D4) video.
-- You need a HDMI splitter device to connect to both the TV and the capture device to the Wii U. (Some capture devices may have a passthrough mode. In this case you don't need a HDMI spitter)
-- HDMI cables to connect the devices
+- You need a HDMI splitter to connect to both the TV and the capture device to the Wii U. (Some capture devices may have a passthrough mode. In this case you don't need a HDMI spitter)
+- HDMI cables to connect everything
 
 ## What do I need to configure on my Wii U to run IkaLog?
 
@@ -64,6 +64,8 @@ Keep in mind that when using realtime desktop capture, your notifications from S
 ## Running WinIkaLog
 
 Extract all files from the ZIP file. Run WinIkaLog_en_NA.BAT to run WinIkaLog for North American copies of the game.
+
+Note that development to make IkaLog work with European copies of the game is in progress.
 
 ### Configure the video source
 
@@ -120,9 +122,9 @@ Your Twitter authentication details will be stored in plain text in the IkaConfi
 
 ### Slack Integration
 
-You can also integrate a Slack bot to post match results into a Slack chat.
+You can also connect a Slack bot to post your match results into a Slack chat.
 
-note: Slack integration supports Japanese only, as of today.
+Please note that Slack integration only supports Japanese as of today.
 
 #### Setting it up
 
@@ -150,19 +152,19 @@ All you have to do is go to your account on stat.ink, get your API Key, and past
 
 Make sure the "Post game results to stat.ink" box is checked, otherwise nothing will be posted.
 
-If you want to try out some of the experimental Ranked Mode features, check those as well, but keep in mind the features may be buggy if you are using a "broken" video capture device (images are offseted, odd color, too many noise, etc.)
+If you want to try out some of the experimental Ranked Mode features, check those as well, but keep in mind the features may be buggy if you are using a "broken" video capture device (images are offset, odd color, too much noise/grainy video, etc.)
 
 ## FAQ
 
 ### IkaLog does not detect my Elgato capture device!
 
-We've investigated the issue for a while and concluded that Elgato Game Capture series have some compatibility issues. Technically IkaLog can detect any DirectShow compatible capture devices but Elgato devices don't show up. Unfortunately core developers don't have the device and no plan to support the device directly, since it seems to be device specific issue. However, We still have several options to get the those work:
+We've investigated the issue for a while and concluded that Elgato Game Capture series cards have some compatibility issues. Technically IkaLog can detect any DirectShow compatible capture devices but Elgato devices don't show up. Unfortunately core developers don't have the device and no plan to support the device directly, since it seems to be device specific issue. However, we still have several options to work with Elgato devices:
 
 - Use ScreenCapture (aka Desktop Capture) to grab the image from the bundled software.
-- Use PURCHASED VERSION of XSplit. It seems the company worked with Elgato closely, XSplit can handle Elgato devices. XSplit can also re-distribute the video to IkaLog. XSplit is also useful for streaming/recording with/without IkaLog. Note that the free version draws a watermark that disturbs IkaLog.
+- Use PURCHASED VERSION of XSplit. It seems the company worked with Elgato closely, XSplit can handle Elgato devices. XSplit can also re-distribute the video to IkaLog. XSplit is also useful for streaming/recording with/without IkaLog. Note that the free version draws a watermark that prevents IkaLog from recognizing events.
 - Some capture devices reported are listed in [[en_CaptureDevices]].
 
-If you succeeded in adding Elgato support for IkaLog, let us know. Elgato actually have DirectShow driver but we need device-specific device initialization hacks. Probably you will need knowledge of DirectShow, Python, OpenCV, Numpy and ctypes to do this.
+If you get an Elgato device to work with IkaLog, please let us know. Elgato cards actually have DirectShow drivers but we need device-specific device initialization hacks. You will likely need knowledge of DirectShow, Python, OpenCV, Numpy and ctypes to do this.
 
 ### WinIkaLog preview shows the video, but nothing works while playing...
 
@@ -178,15 +180,15 @@ It's under investigation but also harmless.
 
 ### IkaLog fails to recognize my weapon/rank/level/kills/deaths!
 
-Since Cause of Death detecion is WIP, it may show some wrong results.
+Since Cause of Death detection is WIP, it may show some wrong results.
 
-Due to the design of IkaLog we cannot assure 100% accuracy, but IkaLog has been tested by Japanese users for several months and proved its accuracy to recognize Weapons, Rank, Level, and K/Ds. The en_NA localization team also did great work. If IkaLog is having trouble recognizing these things a lot, something is probably wrong with your setup.
+Due to the design of IkaLog we cannot assure 100% accuracy, but IkaLog has been tested by Japanese users for several months and proved its accuracy to recognize Weapons, Rank, Level, and K/Ds. The en_NA localization team have also done a great job. If IkaLog is having trouble recognizing these things a lot, something is probably wrong with your setup.
 
 If you are really sure there are bugs in the software, contact the development team below:
 
  https://github.com/hasegaw/IkaLog/issues
 
-You will need to provide us enough information to reproduce and isolate the issue.
+Be sure to save the output from the command prompt, as you will need to provide us enough information to reproduce and isolate the issue.
 
 
 
