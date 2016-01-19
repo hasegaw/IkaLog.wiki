@@ -122,6 +122,8 @@ Your Twitter authentication details will be stored in plain text in the IkaConfi
 
 You can also integrate a Slack bot to post match results into a Slack chat.
 
+note: Slack integration supports Japanese only, as of today.
+
 #### Setting it up
 
 ![slack_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Slack.png)
@@ -140,15 +142,15 @@ It will look like this when configured properly:
 
 Please note that while the accuracy of recognizing weapons and scores is reasonably good, it's not 100% perfect.
 
-note: Slack integration supports Japanese only, as of today.
-
 #### Setting it up
 
 ![stat.ink_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_statink.png)
 
 All you have to do is go to your account on stat.ink, get your API Key, and paste it into the "stat.ink" page on the "Options" page. Then hit Apply.
 
-Make sure the "Post game results to stat.ink" box is checked, otherwise nothing will be posted. If you want to try out some of the experimental Ranked Mode features, check those as well, but keep in mind that they are still in development and may be buggy.
+Make sure the "Post game results to stat.ink" box is checked, otherwise nothing will be posted.
+
+If you want to try out some of the experimental Ranked Mode features, check those as well, but keep in mind the features may be buggy if you are using a "broken" video capture device (images are offseted, odd color, too many noise, etc.)
 
 ## FAQ
 
