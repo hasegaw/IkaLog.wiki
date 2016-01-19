@@ -164,7 +164,9 @@ It's under investigation but also harmless.
 
 ### IkaLog fails to recognize my weapon/rank/level/kills/deaths!
 
-IkaLog has been tested by Japanese users for months and proved its great accuracy to recognize Weapons, Rank, Level, and K/Ds. The en_NA localization team also did great work. If IkaLog is having trouble recognizing these things a lot, something is probably wrong with your setup.
+Since Cause of Death detecion is WIP, it may show some wrong results.
+
+Due to the design of IkaLog we cannot assure 100% accuracy, but IkaLog has been tested by Japanese users for several months and proved its accuracy to recognize Weapons, Rank, Level, and K/Ds. The en_NA localization team also did great work. If IkaLog is having trouble recognizing these things a lot, something is probably wrong with your setup.
 
 If you are really sure there are bugs in the software, contact the development team below:
 
