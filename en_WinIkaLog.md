@@ -157,7 +157,7 @@ Make sure the "Post game results to stat.ink" box is checked, otherwise nothing 
 We've investigated the issue for a while and found Elgato Game Capture series have some compatibility issue. Technically IkaLog can detect any DirectShow compatible capture devices but Elgato devices don't show up. Unfortunately core developers don't have the device and no plan to support the device directly, since it seems to be device specific issue. However, We still have several options to get the those work:
 
 - Use ScreenCapture (aka Desktop Capture) that IkaLog has. [Gomtuu123's post in REDDIT](https://www.reddit.com/r/splatoon/comments/41gmip/ikalog_the_automatic_splatoon_game_logger_has/) described much information about this.
-- Use PURCHASED VERSION of XSplit. It seems the company worked with Elgato closely, XSplit supported Elgato devices. XSplit can also re-distribute the video to IkaLog. XSplit is also useful for streaming/recording with/without IkaLog. Note that the free version draws a watermark that disturbs IkaLog.
+- Use PURCHASED VERSION of XSplit. It seems the company worked with Elgato closely, XSplit can handle Elgato devices. XSplit can also re-distribute the video to IkaLog. XSplit is also useful for streaming/recording with/without IkaLog. Note that the free version draws a watermark that disturbs IkaLog.
 - Some capture devices reported are listed in [[en_CaptureDevices]].
 
 If you succeeded in adding Elgato support for IkaLog, let us know. Elgato actually have DirectShow driver but we need device-specific device initialization hacks. Probably you will need knowledge of DirectShow, Python, OpenCV, Numpy and ctypes to do this.
