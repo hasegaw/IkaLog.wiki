@@ -4,7 +4,7 @@
 
 ## What can I do with IkaLog?
 
-IkaLog (means Squid-Log in Japanese) is third-party software to support Nintendo's Splatoon game players.
+IkaLog (Squid-Log in Japanese) is a third-party program to support players of the Nintendo game, Splatoon.
 
 IkaLog recognizes what's happening in the game through HDMI video capture devices, and outputs battle logs automatically.  
 In addition, IkaLog can also save screenshots of the scoreboard, post messages to Twitter/Slack, and record your gameplay with OBS!
@@ -49,15 +49,15 @@ AmarecTV is useful for previewing, recording, and distributing the stream to sev
 
 #### Capture from your desktop (Realtime desktop capture)
 
-Another way to input your video to IkaLog is by recording your screen. You can use this with a preview window of OBS or Elgato's Game Capture software if your capture card isn't compatible with AmarecTV.
+Another way to input your video to IkaLog is by capturing your screen. You can use this with the preview window from OBS, Elgato Game Capture HD, or other capture software from your card's manufacturer if your capture card isn't compatible with AmarecTV.
 
-Make sure your software is set to show the preview at 100% or 1:1, and that it is set to 1280x720.
+Make sure your software is set to show the preview at 100% or 1:1, and that the resolution is set to 1280x720.
 
 With your Wii U connected and the preview window open, open the HOME menu. Make sure the preview window isn't covered by any other window. In WinIkaLog, ensure "realtime desktop capture" is selected as the input source, then press "Calibrate" with the HOME menu visible. If it worked, the command prompt window in the background should say the calibration was a success, and the "Preview" page in WinIkaLog should show only the HOME menu from your video input.
 
 Now that the software is calibrated, close the HOME menu and start playing the game. Everything should function as expected now.
 
-If it was not able to calibrate, check the resolution of your video input, and make sure that no other window is covering the preview window when you are calibrating.
+If IkaLog was not able to calibrate, check the resolution of your video input, and make sure that no other window is covering the preview window when you are calibrating.
 
 Keep in mind that when using realtime desktop capture, your notifications from Steam and other messaging applications may be visible, so close them while recording.
 
@@ -65,7 +65,7 @@ Keep in mind that when using realtime desktop capture, your notifications from S
 
 Extract all files from the ZIP file. Run WinIkaLog_en_NA.BAT to run WinIkaLog for North American copies of the game.
 
-Note that development to make IkaLog work with European copies of the game is in progress.
+Note that development to make IkaLog work with European copies of the game is in progress. For now, you may use the procedure for NA above, keeping in mind that some game events may not be recognized.
 
 ### Configure the video source
 
@@ -92,13 +92,15 @@ You can set up IkaLog to post a screenshot of your scoreboard to Twitter at the 
 
 #### Setting it up
 
-![twitter_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Twitter.png)
+![twitter_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/en/IkaUI_Twitter.png)
 
 Open the "Twitter" page under the "Options" page. Click the "Connect to Twitter" button, and copy the URL. Go to that URL in your browser, and log in with your Twitter account to allow IkaLog to post for you.
 
 It will return an Access Token and an Access Token Secret. Enter these into their respective boxes in IkaLog.
 
-Check off any additional options you may want at this time, then press Apply.
+Check off any additional options you may want at this time, like posting a screenshot of the scoreboard or including your score in the post, then press Apply.
+
+Make sure the "Post game results to Twitter" box is checked, otherwise nothing will be posted.
 
 #### Using your own ConsumerSecret/ConsumerKey
 
@@ -124,11 +126,11 @@ Your Twitter authentication details will be stored in plain text in the IkaConfi
 
 You can also connect a Slack bot to post your match results into a Slack chat.
 
-Please note that Slack integration only supports Japanese as of today.
+Please note that Slack integration only supports Japanese as of right now.
 
 #### Setting it up
 
-![slack_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_Slack.png)
+![slack_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/en/IkaUI_Slack.png)
 
 All you need to do is enter the WebHook API URL into IkaLog, and enter the bot's name. Check the box if you want a screenshot of the scoreboard attached to the message, and you're done.
 
@@ -146,7 +148,7 @@ Please note that while the accuracy of recognizing weapons and scores is reasona
 
 #### Setting it up
 
-![stat.ink_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/IkaUI_statink.png)
+![stat.ink_setup](https://raw.githubusercontent.com/hasegaw/IkaLog/master/doc/images/en/IkaUI_statink.png)
 
 All you have to do is go to your account on stat.ink, get your API Key, and paste it into the "stat.ink" page on the "Options" page. Then hit Apply.
 
@@ -158,7 +160,7 @@ If you want to try out some of the experimental Ranked Mode features, check thos
 
 ### IkaLog does not detect my Elgato capture device!
 
-We've investigated the issue for a while and concluded that Elgato Game Capture series cards have some compatibility issues. Technically IkaLog can detect any DirectShow compatible capture devices but Elgato devices don't show up. Unfortunately core developers don't have the device and no plan to support the device directly, since it seems to be device specific issue. However, we still have several options to work with Elgato devices:
+We've investigated the issue for a while and concluded that Elgato Game Capture series cards have some compatibility issues. Technically IkaLog can detect any DirectShow compatible capture devices but Elgato devices don't show up. Unfortunately, core developers don't have the device and no plan to support the device directly, since it seems to be a device specific issue. However, we still have several options to work with Elgato devices:
 
 - Use ScreenCapture (aka Desktop Capture) to grab the image from the bundled software.
 - Use PURCHASED VERSION of XSplit. It seems the company worked with Elgato closely, XSplit can handle Elgato devices. XSplit can also re-distribute the video to IkaLog. XSplit is also useful for streaming/recording with/without IkaLog. Note that the free version draws a watermark that prevents IkaLog from recognizing events.
