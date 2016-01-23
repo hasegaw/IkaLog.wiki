@@ -9,17 +9,17 @@ IkaLog is Python-based software. This page describes how to install Python 3.x t
 - Needs OpenCV 3.x (Tested on OpenCV 3.0.0). <br> OpenCV 2.x won't work due to compatibility of Machine Learning features.
 - Needs FFMPEG integration in OpenCV 3.x to open many movie formats, including H.264, and processing those faster.
 - OpenCV 3.x must be installed with its Python3 bindings.
-- Numpy should be configured with linear libraries. Proper configuration will boost IkaLog performance
+- Numpy should be configured with linear libraries. Proper configuration will boost IkaLog performance.
 
-## Remarks
+## Please note
 
-- The prodecure assumes you'll install Python 3.4 on c:\IkaLog\python34\
+- The procedure assumes you'll install Python 3.4 on C:\IkaLog\Python34\
 
-## Dig an installation directory
+## Create an installation directory
 Open Command Prompt (cmd.exe) and do:
 ````
-mkdir c:\IkaLog
-mkdir c:\IkaLog\archives
+mkdir C:\IkaLog
+mkdir C:\IkaLog\archives
 ````
 
 ## Install Python 3.4.3
@@ -35,7 +35,7 @@ Install the installer package to the folder below:
 C:\IkaLog\Python34
 ````
 
-## Install OpenCV 3.0, and Numpy
+## Install OpenCV 3.0 and Numpy
 
 Download Numpy and OpenCV 3.0 packages from the web site below.
 ````
@@ -43,15 +43,15 @@ http://www.lfd.uci.edu/~gohlke/pythonlibs/
 ````
 
 Files to download:
-* numpy‑1.9.3+mkl‑cp34‑none‑win32.whl
-* opencv_python‑3.0.0‑cp34‑none‑win32.whl
+* numpy-1.10.4+mkl-cp34-none-win32.whl
+* opencv_python-3.1.0-cp34-none-win32.whl
 
-Note: cp34 indicates the package is built for CPython 3.4. win32 indicates it is 32bit version.
+Note: cp34 indicates the package is built for CPython 3.4. win32 indicates it is the 32bit version.
 
 ## Install Python modules
 
 ````
-cd c:\IkaLog\Python34\Scripts
+cd C:\IkaLog\Python34\Scripts
 pip install "C:\IkaLog\Archives\numpy-1.9.3+mkl-cp34-none-win32.whl"
 pip install "C:\IkaLog\Archives\opencv_python-3.0.0-cp34-none-win32.whl"
 pip install slackweb
@@ -65,3 +65,15 @@ pip install tornado
 
 ## More installation tasks
 Find and install PyYAML and wxPython 3.x if you want to run IkaUI.py.
+
+wxPython can be downloaded from here:
+```
+http://wxpython.org/Phoenix/snapshot-builds/
+```
+Download the latest build ending in `cp34-none-win32.whl` and install it using `pip` like the other modules above.
+
+and PyYAML can be downloaded from here:
+```
+http://pyyaml.org/wiki/PyYAML
+```
+Download the latest installer ending in `.win32-py3.4.exe` for 32bit Windows and run it. It should automatically find the install directory and go from there.
