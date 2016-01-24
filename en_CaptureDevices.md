@@ -29,6 +29,8 @@ Requirements to work with CVCapture:
 |----------|------|-----|----|----|
 | * | Black Magic<br>Design | [UltraStudio Mini Recorder](https://www.blackmagicdesign.com/jp/store/record-capture-playback/ultrastudiothunderbolt/W-DLUS-04) | 1080p30fps<br>1080i 60fps<br>720p 60fps | Thunderbolt <br> AVFoundation Input |
 | * | Black Magic<br>Design | [Intensity Shuttle USB3.0](https://www.blackmagicdesign.com/jp/store/record-capture-playback/ultrastudiothunderbolt/W-DLUS-04) | 1080p30fps<br>1080i 60fps<br>720p 60fps | USB 3.0 Version <br> AVFoundation Input |
+- I'm looking for someone can develop extended version of OBS that allows IkaLog, broadcasting, and recording simultaneously. I have a modified version of OBS (on Mac) that can redistribute WiiU image to IkaLog, as a proof of concept. It needs the knowledge of C, Python, basic knowledge of  image formats/codecs, and enough experience to modifiy OBS by oneself. Let me know if you are interested in. 
+
 
 Requirements to work with IkaLog on AVFoundationCapture for Mac:
 - Must have a driver supports AVFoundation.
