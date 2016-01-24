@@ -13,7 +13,7 @@
 |  | SKNET | [SK-MVX3A](http://www.sknet-web.co.jp/product/mvx3a/) | 1080p 24fps | PCIe card <br> device "SKNET MonsterX3 HD Capture (Path0)" <br> Reported on Twitter |
 |  | SKNET | [SK-MVX3](http://www.sknet-web.co.jp/product/mvx3/) | 1080p 24fps | PCIe card <br> device "SKNET MonsterX3 HD Capture (Path0)" <br> Weird color range |
 <br>
-- Elgato Game Capture series are not supported.It seems there are product-specific initialization issues. I can still try ScreenCapture (Desktop Capture) in WinIkaLog with the bundled softwares, or purchase XSplit premium license.
+- Elgato Game Capture series are not supported.It seems there are product-specific initialization issues. You still can try ScreenCapture (Desktop Capture) in WinIkaLog with the bundled softwares, or purchase XSplit premium license.
 - Though I won't spend my time for Elgato hardwares, looking for someone can develop a workaround. I have a modified version of OBS (on Mac) that can redistribute WiiU image to IkaLog, as a proof of concept. It needs knowledge of C, Python, basic knowledge of image formats/codecs, and enough experience to modifiy OBS by oneself. Let me know if you are interested in. 
 
 Requirements to work with CVCapture:
