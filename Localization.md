@@ -8,6 +8,13 @@ Documentation, Wiki postings, For pull requests,  and commit logs, either Englis
 
 Contact: @hasegaw at Twitter. Note - original IkaLog team won't localize the software for you. Localization should be done and tested by the local users. 
 
+## Localization Status
+
+| Language, Region | Status | Remarks |
+| en_NA (North America) | 90% | Works great, excepting training of deadly weapon detection is still WIP. |
+| en_EU (Europe) | 80% | Works great. We don't have deadly weapon detection data yet. |
+| Other | 0% | Localization is not started. Need contributors for each region. |
+
 ## What we need
 
 - Engineering resource (Python program development, and mask data manipulation)
