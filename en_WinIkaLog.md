@@ -12,7 +12,7 @@ In addition, IkaLog can also save screenshots of the scoreboard, post messages t
 ## What do I need to run IkaLog?
 
 - You need a video capture device that grab HDMI (or D4) video.
-- You need a HDMI splitter to connect to both the TV and the capture device to the Wii U. (Some capture devices may have a passthrough mode. In this case you don't need a HDMI spitter)
+- You may need an HDMI splitter to connect to both the TV and the capture device to the Wii U. However, some capture devices, like the Elgato Game Capture HD and HD60, have an HDMI port on both sides, passing the Wii U signal to the TV as well as to your computer. If your capture card is like that, you don't need a splitter.
 - HDMI cables to connect everything
 
 ## What do I need to configure on my Wii U to run IkaLog?
