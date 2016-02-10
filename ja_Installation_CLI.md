@@ -56,16 +56,14 @@ class IkaConfig:
         if len(sys.argv) > 1: # 引数を指定した場合はその引数のファイルを読み込んで再生
             print('input from sys.args')
             source = inputs.CVFile()
-            source.start_video_file(sys.argv[1])
+            source.select_source(name=sys.argv[1])
         else:
             if IkaUtils.isWindows():
                 source = inputs.CVCapture()
-                source.start_camera(1)                        # キャプチャデバイスから
+                source.select_source(index=1)                        # キャプチャデバイスから
             else:
                 source = inputs.AVFoundationCapture()
-                source.start_camera(0)                        # キャプチャデバイスから
-
-        source.need_resize = True                    # 720p でない場合はリサイズさせる
+                source.select_source(index=0)                        # キャプチャデバイスから
 
         OutputPlugins = [
             outputs.Screen(wait_ms=1, size=(640, 360)),
