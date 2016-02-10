@@ -58,16 +58,14 @@ class IkaConfig:
         if len(sys.argv) > 1: # Video player mode if IkaLog.py had arguments
             print('input from sys.args')
             source = inputs.CVFile()
-            source.start_video_file(sys.argv[1])
+            source.select_source(name=sys.argv[1])
         else:
             if IkaUtils.isWindows():
                 source = inputs.CVCapture()
-                source.start_camera(1)                        # Index of camera device
+                source.select_source(index=1)                        # Index of camera device
             else:
                 source = inputs.AVFoundationCapture()
-                source.start_camera(0)                        # Index of camera device
-
-        source.need_resize = True
+                source.select_source(index=0)                        # Index of camera device
 
         OutputPlugins = [
             outputs.Screen(wait_ms=1, size=(640, 360)),
