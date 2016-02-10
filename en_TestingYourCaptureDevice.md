@@ -62,7 +62,7 @@ SETUP: Device is setup and ready to capture.
 To configure the device in IkaConfig.py:
 ````
     source = inputs.DirectShow()
-    source.start_camera(7)     # Specify your device number
+    source.select_source(index=7)     # Specify your device number
 ````
 
 
@@ -94,7 +94,7 @@ Please input number of capture device: 1 *(Type the device number)*
 To configure the device in IkaConfig.py:
 ````
     source = inputs.AVFoundationCapture()
-    source.start_camera(1)     # Specify your device number
+    source.select_source(1)     # Specify your device number
 ````
 
 ## GStreamer Capture
@@ -146,5 +146,5 @@ Please input number (or name) of capture device: 0
 To configure the device in IkaConfig.py:
 ````
     source = inputs.CVCapture()
-    source.start_camera(1)     # Specify your device number
+    source.select_source(index=1)     # Specify your device number
 ````
