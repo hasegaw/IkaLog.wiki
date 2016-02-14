@@ -6,6 +6,21 @@
 
 Windows、Mac、そしてLinuxで動きます。
 
+### IkaLog が必要とするCPUパワーは？
+
+推奨構成:
+- SandyBridge (2011年発売) 以降のプロセッサ 最低2コア
+
+動作報告があった構成
+- IvyBridge 1.25GHz 2コア (開発者のMacBook Air)
+- CPU: Core2Duo ( E4600 2.4GHz ), Memory: 8GB, HDD: 930GB, OS: Windows10 <br> [ひたすらレギュラーマッチ](http://sodoko-ika.blogspot.jp/2015/10/core2duoikalog.html)
+
+性能に関する考慮点
+- 使いたい機能や同居させたい処理によって負荷は変わります。 IkaLog 単体か、他のツール（アマレコ、OBS、FaceRig、その他ストリーミングソフトを実行する、など）
+- Windows と Mac であれば Windows 上のほうがちょっとだけ負荷が低いようです (ビデオキャプチャやウインドウシステムのオーバーヘッドなどが主な理由かと思います）
+- 2016年1月28日版以降の IkaLog では負荷を下げるための対策が入っています。ユーザ報告によれば Core2Duo 2.4GHz 環境で、 IkaLog +  アマレコの録画（コーデック不明）が共存できているとのこと。
+
+
 ### IkaLog を動かすためにすべき準備は何ですか？
 
 Windows 上では、ただ単にダウンロードして実行すればそこそこに使える [WinIkaLog](https://dl.dropboxusercontent.com/u/14421778/IkaLog/download.html) を用意していますので、そちらの利用を検討してください。
