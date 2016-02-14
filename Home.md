@@ -3,6 +3,7 @@
 See [[en_Home]] for English pages.
 
 * [はじめてのIkaLog GUI版](https://github.com/hasegaw/IkaLog/blob/master/doc/IkaUI.md) - ダウンロードしたらほぼそのまま使える Windows 版バイナリ
+* [[ja_FAQ]] IkaLogに関するFAQ （よくある質問とその回答）
 * [HDMI キャプチャデバイスの選び方](CaptureDevices) - 動作確認済みキャプチャ機器などの情報はこちら
 * [IkaLog Store （IkaLog 作者に還元できるアフィリエイトリンク集）](http://d.ballade.jp/2015/10/IkaLogStore.html)
 * [「スプラトゥーン」リアルタイム画像解析ツール 「IkaLog」の裏側 ](http://www.slideshare.net/TakeshiHasegawa1/20151016ssmjpikalog) - 動作原理を知りたい方はこちら
