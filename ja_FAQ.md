@@ -14,6 +14,17 @@
 
 動作原理を知りたい方は [「スプラトゥーン」リアルタイム画像解析ツール 「IkaLog」の裏側 ](http://www.slideshare.net/TakeshiHasegawa1/20151016ssmjpikalog) まで。
 
+### IkaLog と [stat.ink](https://stat.ink) の関係は？
+
+IkaLog は @hasegaw が開発をはじめたスプラトゥーンの画面解析ツールです。対して stat.ink は @fetus-hina が提供している Web ベースの戦績記録データベースです。 stat.ink については [stat.inkのFAQ](https://stat.ink/faq) を見てみてください。
+
+IkaLog は stat.ink をサポートしています。 IkaLog で認識したゲームの結果（スクリーンショット、詳細な情報）を stat.ink に投稿し、
+ stat.ink サイト上でそのゲームをレビューできます。
+
+IkaLog自体は2015年6月頃にプロジェクトを開始し、8月に公開しました。 stat.ink は IkaLog （のようなツール）の戦績を記録するため2015年9月末に立ち上がったのと同時に stat.ink への投稿機能を追加しました。
+
+現在の IkaLog は stat.ink との連携にフォーカスしており IkaLog の認識結果をフルに活用できるのは stat.ink と組み合わせた場合のみです。 IkaLog は stat.ink をアテにした作りになっています。同時に、 stat.ink では IkaLog から投稿したデータをベースにスプラトゥーンの各種統計情報をまとめています。
+
 ### IkaLog どんなコンピュータで動きますか？
 
 Windows、Mac、そしてLinuxで動きます。
