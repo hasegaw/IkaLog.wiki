@@ -14,6 +14,12 @@
 
 動作原理を知りたい方は [「スプラトゥーン」リアルタイム画像解析ツール 「IkaLog」の裏側 ](http://www.slideshare.net/TakeshiHasegawa1/20151016ssmjpikalog) まで。
 
+### IkaLogの利用に必要となるウデマエやレベルは？
+
+C- から S+ まで幅広くご利用いただけます。
+
+なお、2016年2月現在、レベル10未満でガチマッチの解放がされていないと（ガチマッチ解放後と画面表示形式が異なるため）ロビー種別の判定に失敗する不具合があります。とはいえレベル10未満で IkaLog が使えないわけでもありません。
+
 ### IkaLog と [stat.ink](https://stat.ink) の関係は？
 
 IkaLog は @hasegaw が開発をはじめたスプラトゥーンの画面解析ツールです。対して stat.ink は @fetus-hina が提供している Web ベースの戦績記録データベースです。 stat.ink については [stat.inkのFAQ](https://stat.ink/faq) を見てみてください。
