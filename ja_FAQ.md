@@ -137,6 +137,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 $
 ```
 
+なお、この問題が WinIkaLog で発生した報告は受けたことがありません。（もし発生していたら教えてください）
+
 ### 日本語が含むフォルダ内に IkaLog があると起動しない ```Win```
 
 IkaLog が使用する OpenCV3.0 + cv2 モジュールの組み合わせで非ASCII文字（漢字を含む全角文字なんでも）を含んだパスにアクセスできない問題があることがわかりました。 e2236ccc (Jan 23, 2016) で修正済です。最新の IkaLog であればこの問題は発生しません。
