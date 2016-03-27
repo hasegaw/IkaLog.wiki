@@ -9,7 +9,8 @@ IkaLog is Python-based software. This page describes how to install Python 3.x t
 - Needs OpenCV 3.x (Tested on OpenCV 3.0.0). <br> OpenCV 2.x won't work due to incompatibility of machine learning features.
 - Needs FFMPEG integration in OpenCV 3.x to open many movie formats, including H.264, and processing those faster.
 - OpenCV 3.x must be installed with its Python3 bindings.
-- Numpy should be configured with linear libraries. Proper configuration will boost IkaLog performance.
+- NumPy should be configured with linear libraries. Proper configuration will boost IkaLog performance.
+- Encoding mode must be utf-8.
 - The procedure below assumes you'll install Python 3.4 on C:\IkaLog\Python34\
 
 ## Create an installation directory
