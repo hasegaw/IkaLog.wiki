@@ -117,8 +117,25 @@ IkaLogが必要とするランタイムがシステムにインストールさ�
 
 [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/ja-jp/download/details.aspx?id=5555)
 
-### IkaLogがキャプチャデバイスの初期化に失敗する
+### UnicodeDecodeError が発生する ```Win``` ```Mac``` ```Linux```
 
+```UnicodeDecodeError: 'utf-8' codec can't decode byte 0xae in position 9: invalid start byte```
+
+何故か、お使いの Python 3 が  utf-8 を扱えていません。 Python 3 のインストールを見直してください。
+
+utf-8 が扱える Python かどうかは下記要領で確認できます。
+
+```
+$ python3
+Python 3.4.3 (default, Jul 13 2015, 12:18:23)
+[GCC 4.2.1 Compatible Apple LLVM 6.1.0 (clang-602.0.53)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import sys
+>>> sys.getdefaultencoding()
+'utf-8'
+>>>
+$
+```
 
 ### 日本語が含むフォルダ内に IkaLog があると起動しない ```Win```
 
