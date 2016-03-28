@@ -44,45 +44,6 @@ dhcp44-82:IkaLog hasegaw$ cp IkaConfig.py.sample IkaConfig.py
 dhcp44-82:IkaLog hasegaw$ vim IkaConfig.py
 ````
 
-Sample of IkaConfig.py for Developers
-````
-import sys
-
-import ikalog.inputs as inputs
-import ikalog.outputs as outputs
-from ikalog.utils import IkaUtils
-
-class IkaConfig:
-
-    def config(self):
-        if len(sys.argv) > 1: # Video player mode if IkaLog.py had arguments
-            print('input from sys.args')
-            source = inputs.CVFile()
-            source.select_source(name=sys.argv[1])
-        else:
-            if IkaUtils.isWindows():
-                source = inputs.CVCapture()
-                source.select_source(index=1)                        # Index of camera device
-            else:
-                source = inputs.AVFoundationCapture()
-                source.select_source(index=0)                        # Index of camera device
-
-        OutputPlugins = [
-            outputs.Screen(wait_ms=1, size=(640, 360)),
-            outputs.Console(),
-            outputs.DebugLog(dir='./debug/', screenshot=False),
-            source,
-        ]
-
-        print(OutputPlugins)
-
-        return [source, OutputPlugins]
-
-if __name__ == "__main__":
-    obj = IkaConfig()
-    print(obj.config())
-````
-
 ## Configuring PYTHONPATH
 
 The core part is IkaLog is implemented as ikalog Python module. IkaLog, and IkaUI should find the modules but you need to specify PYTHONPATH as below, so that python find your ikalog module in current directory("."). This allows to import ikalog.* namespaces in your Python commandline.
@@ -96,76 +57,121 @@ MacOS X (bash):
 dhcp44-82:IkaLog_github hasegaw$ export PYTHONPATH=.
 ````
 
-
 ## Process a sample video in dropbox
 
 If you have IkaConfig.py above, you can process a movie from Dropbox:
 
 ````
 dhcp44-82:IkaLog_github hasegaw$ export PYTHONPATH=.
-dhcp44-82:IkaLog_github hasegaw$ python3 IkaLog.py https://dl.dropboxusercontent.com/u/14421778/IkaLog/ikalog_sample.mp4
+dhcp44-82:IkaLog_github hasegaw$ python3 IkaLog.py --input_file https://dl.dropboxusercontent.com/u/14421778/IkaLog/ikalog_sample.mp4
 ````
 
 Output Example
 ````
-input from sys.args
-<ikalog.inputs.cvcapture.CVCapture object at 0x105b7d358>: initalizing pre-recorded video file https://dl.dropboxusercontent.com/u/14421778/IkaLog/ikalog_sample.mp4
-[<ikalog.outputs.preview.Screen object at 0x105b7d3c8>, <ikalog.outputs.console.Console object at 0x105b7d5f8>, <ikalog.outputs.json.JSON object at 0x109ae34e0>, <ikalog.outputs.debug.DebugLog object at 0x109b66d68>, <ikalog.inputs.cvcapture.CVCapture object at 0x105b7d358>]
-start model.train 972
-done model.train
-Loaded weapons recoginization model.
+dhcp44-81:IkaLog_github9 hasegaw$ python3 IkaLog.py --input_file /Users/hasegaw/Dropbox/Public/IkaLog/ikalog_sample.mp4
+IkaLog Primary CLI Language: en (set LANG to override)
+IkaLog Game Language: ja (set IKALOG_LANG to override)
+<ikalog.utils.icon_recoginizer.weapon.WeaponRecoginizer object at 0x1109f5cc0>: KNN Trained (6967 samples)
+<ikalog.utils.icon_recoginizer.gearpower.GearPowerRecoginizer object at 0x1109f5f60>: KNN Trained (1010 samples)
+<ikalog.utils.icon_recoginizer.gearpower.GearPowerRecoginizer object at 0x1109f5f60>: KNN Trained (1010 samples)
+<ikalog.inputs.filters.warp_model.WarpFilterModel object at 0x1162c77f0>: Loaded model data
+  /Users/hasegaw/work/IkaLog_github9/data/webcam_calibration.ja.model (3010 keypoints)
+<ikalog.outputs.websocket_server.WebSocketServer object at 0x1162c74e0>
+helllo
+[<ikalog.outputs.preview.Screen object at 0x1162bd278>, <ikalog.outputs.console.Console object at 0x1162c7710>, <ikalog.outputs.printjson.JSON object at 0x1162c76a0>, <ikalog.outputs.twitter.Twitter object at 0x1162c75f8>, <ikalog.outputs.debug.DebugLog object at 0x1162c7470>, <ikalog.outputs.websocket_server.WebSocketServer object at 0x1162c74e0>, <ikalog.outputs.preview_detected.PreviewDetected object at 0x1162c7860>, <ikalog.outputs.osx.say.Say object at 0x11d33ecf8>, <ikalog.inputs.opencv_file.CVFile object at 0x1162c75c0>]
+<ikalog.outputs.websocket_server.WebSocketServer object at 0x1162c74e0>: Listen port 9090
+<ikalog.outputs.websocket_server.WebSocketServer object at 0x1162c74e0>: Started server thread
+<ikalog.scenes.game.inklings_tracker.InklingsTracker object at 0x1162b8c88>: switching to state _state_start
 [event] 00:00 on_lobby_matched  Lobby_type: tag, team_members: 2
-ゲームスタート。マップ アロワナモール ルール ガチホコバトル
+<ikalog.scenes.game.start.GameStart object at 0x11262ef98>: switching to state _state_tracking
+<ikalog.scenes.game.inklings_tracker.InklingsTracker object at 0x1162b8c88>: switching to state _state_start
+Game Start. Stage: Arowana Mall, Mode: Rainmaker
 [event] 00:10 on_game_start
-<ikalog.scenes.game.game_start.GameStart object at 0x10d6612e8>: switching to state _state_default
-プレイヤーをたおした！
-[event] 00:44 on_game_killed
+<ikalog.scenes.game.start.GameStart object at 0x11262ef98>: switching to state _state_default
+<ikalog.scenes.game.inklings_tracker.InklingsTracker object at 0x1162b8c88>: switching to state _state_start
+Go!
+[event] 00:16 on_game_go_sign
+<ikalog.scenes.game.inklings_tracker.InklingsTracker object at 0x1162b8c88>: switching to state _state_default
+/usr/local/lib/python3.4/site-packages/numpy/core/_methods.py:59: RuntimeWarning: Mean of empty slice.
+  warnings.warn("Mean of empty slice.", RuntimeWarning)
+/usr/local/lib/python3.4/site-packages/numpy/core/_methods.py:71: RuntimeWarning: invalid value encountered in double_scalars
+  ret = ret.dtype.type(ret / rcount)
+[event] 00:16 on_game_inkling_state_update  [[True, True, True, True], [True, True, True, True]]
+[event] 00:30 on_game_inkling_state_update  [[True, True, True, True], [False, True, True, True]]
+[event] 00:31 on_game_inkling_state_update  [[True, True, True, True], [False, True, True, False]]
+<ikalog.scenes.game.ranked_battle_events.GameRankedBattleEvents object at 0x1162b8198>: switching to state _state_pending
+<ikalog.scenes.game.ranked_battle_events.GameRankedBattleEvents object at 0x1162b8198>: trigger an event on_game_rainmaker_we_got
+We have the Rainmaker!
+[event] 00:33 on_game_rainmaker_we_got
+<ikalog.scenes.game.ranked_battle_events.GameRankedBattleEvents object at 0x1162b8198>: switching to state _state_triggered
+<ikalog.scenes.game.ranked_battle_events.GameRankedBattleEvents object at 0x1162b8198>: switching to state _state_default
+<ikalog.scenes.game.ranked_battle_events.GameRankedBattleEvents object at 0x1162b8198>: matched None
+[event] 00:35 on_game_inkling_state_update  [[True, True, True, False], [False, True, True, False]]
+[event] 00:35 on_game_inkling_state_update  [[True, True, True, True], [False, True, True, False]]
+[event] 00:37 on_game_inkling_state_update  [[True, True, True, True], [False, False, True, False]]
+[event] 00:39 on_game_inkling_state_update  [[True, True, True, True], [True, False, True, False]]
+[event] 00:39 on_game_inkling_state_update  [[True, True, True, True], [True, False, True, True]]
+<ikalog.scenes.game.special_weapon.GameSpecialWeapon object at 0x1162b4668>: switching to state _state_tracking
+[event] 00:43 on_game_inkling_state_update  [[True, True, True, True], [True, False, False, True]]
+Splatted an enemy!
+[event] 00:43 on_game_killed
+[event] 00:44 on_game_inkling_state_update  [[True, True, True, True], [False, False, True, True]]
+[event] 00:44 on_game_inkling_state_update  [[True, True, True, True], [True, False, False, True]]
+[event] 00:44 on_game_inkling_state_update  [[True, True, True, False], [False, True, True, False]]
+<ikalog.scenes.game.special_weapon.GameSpecialWeapon object at 0x1162b4668>: switching to state _state_default
+[event] 00:44 on_game_inkling_state_update  [[True, True, True, True], [True, False, False, True]]
+[event] 00:45 on_game_inkling_state_update  [[True, True, True, True], [True, True, False, True]]
+[event] 00:48 on_game_inkling_state_update  [[True, False, True, True], [True, True, False, True]]
+[event] 00:48 on_game_inkling_state_update  [[True, False, True, True], [True, True, False, False]]
+Game End.
 [event] 00:53 on_game_finish
-[event] 01:00 on_result_judge  judge: win, knockout: None
-ゲーム終了。 ステージ:アロワナモール ルール:ガチホコバトル 勝ち 1K/0D 使用ブキ:デュアルスイーパーカスタム チーム内順位: 2 プレイ前ウデマエ B
-[event] 01:07 on_game_individual_result
-[event] 01:16 on_result_udemae  {'udemae_str_after': 'b', 'udemae_exp_after': 36, 'udemae_exp': 24, 'udemae_str': 'b'}
-  img_cash: (image)
-  exp: 4472576
-  level: 43
-  cash: 1820744
-  img_exp: (image)
-  img_level: (image)
-  gear 0 : img_name
-  gear 0 : img_main
-  gear 0 : img_sub3
-  gear 0 : img_sub1
-  gear 0 : img_sub2
-  gear 1 : img_name
-  gear 1 : img_main
-  gear 1 : img_sub3
-  gear 1 : img_sub1
-  gear 1 : img_sub2
-  gear 2 : img_name
-  gear 2 : img_main
-  gear 2 : img_sub3
-  gear 2 : img_sub1
-  gear 2 : img_sub2
-[event] 01:23 on_result_gears
-[event] 01:27 on_lobby_matching  Lobby_type: tag
+trigger event
+[event] 00:59 on_result_judge  judge: win, knockout: True
+<ikalog.scenes.result_detail.ResultDetail object at 0x1162b8f98>: switching to state _state_tracking
+<ikalog.scenes.result_detail.ResultDetail object at 0x1162b8f98>: weapons recoginition started.
+<ikalog.scenes.result_detail.ResultDetail object at 0x1162b8f98>: weapons recoginition done.
+Results. Stage: Arowana Mall, Mode: Rainmaker, Result: won 1K/0D Weapon: dualsweeper_custom Rank in the team: 2 Rank: B
+[event] 01:08 on_game_individual_result
+<ikalog.scenes.game.inklings_tracker.InklingsTracker object at 0x1162b8c88>: switching to state _state_start
+<ikalog.scenes.result_udemae.ResultUdemae object at 0x1162bd2b0>: switching to state _state_tracking
+<ikalog.scenes.result_detail.ResultDetail object at 0x1162b8f98>: switching to state _state_default
+<ikalog.scenes.result_gears.ResultGears object at 0x1162bd390>: switching to state _state_tracking
+<ikalog.scenes.result_udemae.ResultUdemae object at 0x1162bd2b0>:  udemae change: b 24 -> b 36
+[event] 01:16 on_result_udemae  {'udemae_str': 'b', 'udemae_exp': 24, 'udemae_exp_after': 36, 'udemae_str_after': 'b'}
+<ikalog.scenes.result_udemae.ResultUdemae object at 0x1162bd2b0>: switching to state _state_default
+[event] 01:24 on_result_gears
+<ikalog.scenes.result_gears.ResultGears object at 0x1162bd390>: switching to state _state_default
 Watchdog fired. Closing current session
-ゲームセッション終了
-[event] 01:27 on_game_session_end  death_reasons = {}
-Traceback (most recent call last):
-  File "IkaLog.py", line 41, in <module>
-    engine.run()
-  File "/Users/hasegaw/work/IkaLog_github8/ikalog/engine.py", line 222, in run
-    self.process_frame()
-  File "/Users/hasegaw/work/IkaLog_github8/ikalog/engine.py", line 174, in process_frame
-    frame, t = self.read_next_frame(skip_frames=skip_frames)
-  File "/Users/hasegaw/work/IkaLog_github8/ikalog/engine.py", line 82, in read_next_frame
-    frame, t = self.capture.read()
-  File "/Users/hasegaw/work/IkaLog_github8/ikalog/inputs/cvfile.py", line 59, in read
-    raise EOFError
-EOFError
+Game Session end.
+<ikalog.outputs.printjson.JSON object at 0x1162c76a0> (enabled = True)
+<ikalog.outputs.twitter.Twitter object at 0x1162c75f8> (enabled = True)
+Tweet: @_ikalog_ Just won Rainmaker at Arowana Mall (2016/03/29 00:55)  #IkaLogResult
+[event] 01:25 on_game_session_end  death_reasons = {}
+[event] 01:27 on_lobby_matching  Lobby_type: tag
+0.216s <ikalog.scenes.game.timer_icon.GameTimerIcon object at 0x10c46e320>
+6.756s <ikalog.scenes.game.start.GameStart object at 0x11262ef98>
+0.006s <ikalog.scenes.game.go_sign.GameGoSign object at 0x1162b4358>
+0.215s <ikalog.scenes.game.kill.GameKill object at 0x1162b4438>
+0.054s <ikalog.scenes.game.dead.GameDead object at 0x1162b4518>
+0.004s <ikalog.scenes.game.oob.GameOutOfBound object at 0x1162b4630>
+0.074s <ikalog.scenes.game.finish.GameFinish object at 0x1162b4b70>
+0.081s <ikalog.scenes.game.special_gauge.GameSpecialGauge object at 0x1162b4c50>
+0.074s <ikalog.scenes.game.special_weapon.GameSpecialWeapon object at 0x1162b4668>
+2.045s <ikalog.scenes.game.ranked_battle_events.GameRankedBattleEvents object at 0x1162b8198>
+0.033s <ikalog.scenes.game.paint_score_tracker.PaintScoreTracker object at 0x1162b8b00>
+0.123s <ikalog.scenes.game.objective_tracker.ObjectiveTracker object at 0x1162b46a0>
+0.003s <ikalog.scenes.game.splatzone_tracker.SplatzoneTracker object at 0x1162b8ba8>
+0.165s <ikalog.scenes.game.inklings_tracker.InklingsTracker object at 0x1162b8c88>
+0.557s <ikalog.scenes.result_judge.ResultJudge object at 0x1162b8cc0>
+0.812s <ikalog.scenes.result_detail.ResultDetail object at 0x1162b8f98>
+0.171s <ikalog.scenes.result_udemae.ResultUdemae object at 0x1162bd2b0>
+12.747s <ikalog.scenes.result_gears.ResultGears object at 0x1162bd390>
+0.035s <ikalog.scenes.result_festa.ResultFesta object at 0x1162bd5c0>
+0.259s <ikalog.scenes.lobby.Lobby object at 0x1162bd748>
+0.114s <ikalog.scenes.downie.Downie object at 0x1162c7198>
+0.388s <ikalog.scenes.blank.Blank object at 0x1162bd400>
+bye!
 ````
-
-EOFError is expected at the end of file.
 
 If you can't play the movie, you may have issues in your OpenCV 3.x installation (e.g. missed --with-ffmpeg)
 
