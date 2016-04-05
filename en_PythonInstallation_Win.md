@@ -5,7 +5,7 @@ IkaLog is Python-based software. This page describes how to install Python 3.x t
 ## Python3 requirements
 
 - Tested with Python 3.4.3, but IkaLog should work with Python 3.5 either. Of course you'll need to find corresponding prerequisites.
-- 32BIT VERSION OF PYTHON & OPENCV BINARY IS STRONGLY SUGGESTED, since some capture devices don't provide DirectShow support for x64 applications. videoinput.dll in IkaLog/lib/ is also compiled for x32 version of Python.
+- 32BIT VERSION OF PYTHON & OPENCV BINARY IS STRONGLY RECOMMENDED, since some capture devices don't provide DirectShow support for x64 applications. videoinput.dll in IkaLog/lib/ is also compiled for x32 version of Python.
 - Needs OpenCV 3.x (Tested on OpenCV 3.0.0). <br> OpenCV 2.x won't work due to incompatibility of machine learning features.
 - Needs FFMPEG integration in OpenCV 3.x to open many movie formats, including H.264, and processing those faster.
 - OpenCV 3.x must be installed with its Python3 bindings.
