@@ -87,7 +87,9 @@ dhcp44-82:~ hasegaw$
 
 ## MacPorts を使った場合
 
-まず [MacPorts](https://www.macports.org/install.php) と [XCode](https://itunes.apple.com/jp/app/xcode/id497799835) をインストールする。XCode は MacOS のバージョンに合わせて最新のものに更新する。 XCode を更新したら必ず `sudo port selfupdate; sudo port -uv upgrade installed` を実行する。
+まず [MacPorts](https://www.macports.org/install.php) と [XCode](https://itunes.apple.com/jp/app/xcode/id497799835) をインストールします。XCode は MacOS のバージョンに合わせて最新のものに更新します。 XCode を更新したら必ず `sudo port selfupdate; sudo port -uv upgrade installed` を実行します。（2016年4月、El Capitanで動作確認）
+
+以下手順
 
 ```sh
 $ sudo port selfupdate
