@@ -84,3 +84,30 @@ dhcp44-82:~ hasegaw$
 - BlackMagic MediaExpress アプリケーションを終了します。
 - [インプットプラグインを単体で動かす](インプットプラグインを単体で動かす) を参考に AVFoundationCapture.py を実行し、キャプチャ機能が動作すること、指定すべきデバイス番号を確認します。
 - IkaConfig.py で AVFoundationCapture をソースとして指定します。この際に先のデバイス番号が必要になります。
+
+## MacPorts を使った場合
+
+まず [MacPorts](https://www.macports.org/install.php) と [XCode](https://itunes.apple.com/jp/app/xcode/id497799835) をインストールする。XCode は MacOS のバージョンに合わせて最新のものに更新する。 XCode を更新したら必ず `sudo port selfupdate; sudo port -uv upgrade installed` を実行する。
+
+```sh
+$ sudo port selfupdate
+$ sudo port install python34 py34-numpy py34-pip python_select
+$ sudo port select --set python python34
+$ sudo port select --set pip pip34
+$ port select --summary ## pipとpythonがそれぞれ3.4を指していればOK
+Name       Selected     Options
+====       ========     =======
+cython     cython34     cython27 cython34 none
+llvm       none         mp-llvm-3.7 none
+nosetests  none         nosetests27 nosetests34 none
+pip        pip34        pip34 none
+python     python34     python26-apple python27 python27-apple python34 none
+python2    python27     python27 none
+python3    python34     python34 none
+sphinx     py34-sphinx  py34-sphinx none
+$ sudo port install opencv +python34
+$ python -c "import cv2; import numpy"
+$ sudo pip install slackweb fluent-logger requests-oauthlib urllib3 u-msgpack-python Pillow tornado
+$ cd ~/IkaLog
+$ PYTHONPATH=. python ikalog/inputs/osx/avfoundation_capture.py 
+```
