@@ -75,7 +75,7 @@ dhcp44-82:~ hasegaw$
 ```
 
 ### IkaLog導入
-[GitHubからのIkaLog導入](https://github.com/hasegaw/IkaLog/wiki/IkaLog_Installation) を確認してください。
+[GitHubからのIkaLog導入](https://github.com/hasegaw/IkaLog/wiki/ja_Installation_CLI) を確認してください。
 
 ### キャプチャデバイスの確認と設定
 
