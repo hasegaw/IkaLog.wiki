@@ -19,7 +19,7 @@ WinIkaLog をそのまま使うのではなく、自分でカスタマイズし�
 * [開発環境の構築(Linux)](開発環境の構築(Linux))
 
 IkaLog の導入
-* [GitHubからのIkaLog導入](IkaLog_Installation)
+* [GitHubからのIkaLog導入](ja_Installation_CLI)
 
 ## 開発者向け
 
