@@ -194,8 +194,59 @@ OUTPUT_ARGS['StatInk'] = {
 | video_id | "" | |
 | payload_file | "my_battle.msgpack" | Post from Stat.Ink payload file |
 
+### Twitter: Twitter Integration
+
+```
+OUTPUT_PLUGINS.append('Twitter')
+OUTPUT_ARGS['Twitter'] = {
+    'consumer_key': 'YOUR_CONSUMER_TOKEN',
+    'consumer_secret': 'YOUR_CONSUMER_SECRET',
+    'access_token': 'YOUR_ACCESS_TOKE',
+    'access_token_secret': 'YOUR_ACCESS_TOKE_SECRET',
+    'attach_image': False,
+    'footer': 'マンメンミ',
+    'tweet_my_score': False,
+    'tweet_kd': False,
+    'tweet_udemae': False,
+    'use_reply': True,
+}
+```
+| Field | Value(example) | Description |
+|-------|----------------|-------------|
+| consumer_key | "ABCabc123" | API Key of your account in Stat.Ink |
+|  consumer_secret | "ABCabc123" | |
+| access_token | "ABCabc123" | |
+| access_token_secret | "ABCabc123" | |
+| attach_image | False | Attach a scoreboard image to the tweet. |
+| footer | "Staaay Fresh!" | Additional text message |
+| tweet_my_score | False | Tweet Turf battle points |
+| tweet_kd |  False | Tweet Kill/Death numbers |
+| tweet_udemae | False | Tweet Ranked-battle Rank. |
+| use_reply | True | If set to True, the tweet will be a reply to ```@ikalog``` (The tweet will be hidden from non-```@ikalog``` followers |
+
+### WebSocketServer: WebSocket Server
+```
+OUTPUT_PLUGINS.append('WebSocketServer')
+OUTPUT_ARGS['WebSocketServer'] = {'enabled': True}
+```
+
+| Field | Value(example) | Description |
+|-------|----------------|-------------|
+| Enaled | True | Enable |
 
 
+### Description: 
+
+Output description file. Use with CVFile.
+
+```
+OUTPUT_PLUGINS.append('Description')
+OUTPUT_ARGS['Description'] = {'output_filepath': 'description.txt'}
+```
+
+| Field | Value(example) | Description |
+|-------|----------------|-------------|
+| output_filepath | 'description.txt' | Filename to be written |
 
 
 ### DebugLog: Debug Info (for developers)
