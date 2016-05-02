@@ -256,10 +256,53 @@ OUTPUT_ARGS['Description'] = {'output_filepath': 'description.txt'}
 | Field | Value(example) | Description |
 |-------|----------------|-------------|
 | wait_ms | 1 | Wait time per frame processing. <br> if set to 0, 1ms per 2 sec (For performance) |
-| dir | "./screenshots" | two-dimension tuple to specify size of the preview window, by pixel. |
+| dir | "./screenshots" |  window, by pixel. |
+
+### DebugVideoWriter: Video Writer for Debugging (Flight Recorder)
+
+```
+OUTPUT_ARGS['DebugVideoWriter'] = {'dir': './debug_videos/'}
+```
+
+| Field | Value(example) | Description |
+|-------|----------------|-------------|
+| dir | "./debug_videos/" | Output Directory |
+
+### PreviewDetected: Draw rects in Preview
+
+```
+OUTPUT_PLUGINS.append('PreviewDetected')
+OUTPUT_ARGS['PreviewDetected'] = {}
+```
+
+No additional parameters.
 
 
 
 
+### BoyomiClient: Narrator by Boyomichan
+
+Not supported on New IkaConfig yet
+```
+def __init__(self, host='127.0.0.1', port=50001):
+```
+
+
+ Field | Value(example) | Description |
+|-------|----------------|-------------|
+| host | "127.0.0.1" | Hostname of BoyomiChan Server |
+| port | 24224 | port of BoyomiChan Server |
+
+### MikuMikuMouth: Narration by Miku Miku Mouth
+
+Not supported on New IkaConfig yet
+
+```
+def __init__(self, host='127.0.0.1', port=50001):
+```
+ Field | Value(example) | Description |
+|-------|----------------|-------------|
+| host | "127.0.0.1" | IP Address to bind |
+| port | 24224 | port number to bind |
 
 
