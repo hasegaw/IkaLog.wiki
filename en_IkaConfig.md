@@ -282,7 +282,7 @@ No additional parameters.
 
 ### BoyomiClient: Narrator by Boyomichan
 
-Not supported on New IkaConfig yet
+Not supported in New IkaConfig yet
 ```
 def __init__(self, host='127.0.0.1', port=50001):
 ```
@@ -295,7 +295,7 @@ def __init__(self, host='127.0.0.1', port=50001):
 
 ### MikuMikuMouth: Narration by Miku Miku Mouth
 
-Not supported on New IkaConfig yet
+Not supported in New IkaConfig yet
 
 ```
 def __init__(self, host='127.0.0.1', port=50001):
