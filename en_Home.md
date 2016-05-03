@@ -12,6 +12,7 @@
 
 - [[en_Installation_CLI]] - Procedures to download IkaLog from GitHub and run
 - [[en_TestingYourCaptureDevice]] - Procedures to test and configure IkaLog with your capture device
+- [[en_IkaConfig]] - How to configure IkaLog CLI
 
 
 ## IkaLog Development and Localization
