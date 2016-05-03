@@ -4,7 +4,11 @@ IkaConfig.py is IkaLog configuration file. The file must be valid as Python scri
 
 ### Old format is still compatible
 
-Since commit fec6ce274417b04f785cd722e29391ccaea5de20, the format of IkaConfig.py changed. Though, the loader will identify if the config is older or newer version and provides backward compatibility, your old config should be valid still.
+Since commit fec6ce274417b04f785cd722e29391ccaea5de20, the format of IkaConfig.py changed. This page describes newer verson of IkaConfig.py. Though, the loader will identify if the config is older or newer version and provides backward compatibility, your old config should be valid still.
+
+## Copy IkaConfig.py.sample to IkaConfig.py
+
+```IkaConfig.py.sample``` file is a good start point.
 
 ## Selecting the source
 
