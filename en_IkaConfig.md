@@ -21,6 +21,7 @@ We have several input sources today.
 | CVFile | Read a movie file using OpenCV VideoCapture | Y | Y | Y |
 | GStreamer | Receive stream from GStreamer via OpenCV VideoCapture | ? | ? | Y |
 | AVFoundationCapture | Capture using a image grabber via OS X AVFoundation Framework | N | Y | N |
+| ScreenCapture | Capture Wii U image from your desktop | Y | N | N |
 
 * For reported compatible devices, see [[en_CaptureDevices]]
 * To know index number of your capture device to use, see [[en_TestingYourCaptureDevice]]
