@@ -38,7 +38,7 @@ drwxr-xr-x   8 hasegaw  staff    272 Oct 22 14:27 test
 drwxr-xr-x  10 hasegaw  staff    340 Oct 22 14:27 tools
 ````
 
-Make a config file
+Make a config file (See [[en_IkaConfig]] for details)
 ````
 dhcp44-82:IkaLog hasegaw$ cp IkaConfig.py.sample IkaConfig.py
 dhcp44-82:IkaLog hasegaw$ vim IkaConfig.py
