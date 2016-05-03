@@ -61,8 +61,8 @@ SETUP: Device is setup and ready to capture.
 ````
 To configure the device in IkaConfig.py:
 ````
-    source = inputs.DirectShow()
-    source.select_source(index=7)     # Specify your device number
+INPUT_SOURCE = 'DirectShow'
+INPUT_ARGS['DirectShow'] = {'device': 7}
 ````
 
 
@@ -93,16 +93,16 @@ Please input number of capture device: 1 *(Type the device number)*
 ````
 To configure the device in IkaConfig.py:
 ````
-    source = inputs.AVFoundationCapture()
-    source.select_source(1)     # Specify your device number
+INPUT_SOURCE = 'AVFoundationCapture'
+INPUT_ARGS['AVFoundationCapture'] = {'device': 1}
 ````
 
 ## GStreamer Capture
 
 To configure BMD decklink device in IkaConfig.py:
 ````
-        #source = inputs.GStreamer()
-        #source.start_gstreamer("decklinksrc connection=hdmi mode=720p5994 device-number=0 ! videoconvert ! appsink")
+INPUT_SOURCE = 'GStreamer'
+INPUT_ARGS['GStreamer'] = {'source': 'videotestsrc ! videoconvert ! appsink'}vice-number=0 ! videoconvert ! appsink")
 ````
 
 ## CVCapture (Windows, Mac, and Linux)
