@@ -2,6 +2,11 @@
 
 IkaWatcher は、指定したディレクトリを監視します。新しいビデオファイルを検出したら IkaLog.py を実行してビデオファイルを解析します。
 
+IkaWatcher の主なユースケースは、下記のシチュエーションで、 stat.ink への投稿などを行いたい場合が想定されます。
+
+* IkaLog にキャプチャデバイスを使わせたくない。他のソフトウェアで録画した動画を IkaLog で後で処理する場合の自動化。
+* OSのキャプチャデバイス機能を準拠しておらず IkaLog と互換性がないキャプチャデバイスを利用している場合。専用ソフトウェアで録画し、後で IkaLog で処理する場合の自動化。
+
 ### おことわり
 
 IkaWatcher を動作させるためには IkaLog を GitHub から入手し、実行環境を準備する必要があります。これらの手順については Wiki 上の情報を確認してください。個別の環境構築サポート依頼には応じません。
@@ -10,6 +15,19 @@ IkaWatcher を動作させるためには IkaLog を GitHub から入手し、�
 
 * watchdog モジュールをインストールしてください。 <br> https://pypi.python.org/pypi/watchdog
 * IkaConfig.py を設定してください。
+
+## IkaConfig.py の設定
+
+IkaWatcher から起動される IkaLog が参照する設定ファイル IkaConfig.py  を記述します。以下は stat.ink に最低限の投稿を行う設定例です。
+
+```
+OUTPUT_PLUGINS.append('StatInk')
+OUTPUT_ARGS['StatInk'] = {
+    'api_key': '(your API key here)',
+}
+```
+IkaConfig の設定方法についての最新ドキュメントは [[en_IkaConfig]] にあります。
+
 
 ## IkaWatcher の実行方法
 
@@ -45,7 +63,9 @@ IkaWatcher 動作中、パターン（例: videos/*.mp4）にマッチするビ�
 
 ```$IKALOG_PATH/IkaLog.py -f ビデオファイル.mp4```
 
-終了する場合は Ctrl-C を押下します。
+IkaLog は、 IkaConfig.py のパラメータで動作します。ビデオファイルを処理し、 stat.ink 投稿が有効となっていれば、解析内容が stat.ink に投稿されるなどのアクションが実行されます。
+
+IkaWatcher を終了する場合は Ctrl-C を押下します。
 
 ```
 ^C==== KeyboardInterrupt ====
