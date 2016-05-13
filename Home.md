@@ -24,7 +24,7 @@ IkaLog の導入
 ## IkaLog.py (IkaLog CLI)
 
 * [IkaConfig.py の設定方法](en_IkaConfig) ※英語版のみ
-* [[IkaWatcher]] - ビデオ録画ファイルを検出したら IkaLog で自動処理するツール
+* [IkaWatcher](ja_IkaWatcher) - ビデオ録画ファイルを検出したら IkaLog で自動処理するツール
 
 ## 開発者向け
 
