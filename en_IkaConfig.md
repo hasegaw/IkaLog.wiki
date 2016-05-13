@@ -1,10 +1,10 @@
 # Writing IkaConfig.py
 
-IkaConfig.py is IkaLog configuration file. The file must be valid as Python script.
+IkaConfig.py is IkaLog configuration file. The file must be a valid Python script.
 
 ### Old format is still compatible
 
-Since commit fec6ce274417b04f785cd722e29391ccaea5de20, the format of IkaConfig.py changed. This page describes newer verson of IkaConfig.py. Though, the loader will identify if the config is older or newer version and provides backward compatibility, your old config should be valid still.
+Since commit fec6ce274417b04f785cd722e29391ccaea5de20, the format of IkaConfig.py has been changed. This page describes newer verson of IkaConfig.py. Though, the loader will identify if the config is older or newer version, and provides backward compatibility, so your older configuration file still should be valid.
 
 ## Copy IkaConfig.py.sample to IkaConfig.py
 
@@ -25,10 +25,11 @@ We have several input sources today.
 
 * For reported compatible devices, see [[en_CaptureDevices]]
 * To know index number of your capture device to use, see [[en_TestingYourCaptureDevice]]
+* use ```--input``` parameter to override.
 
 ### DirectShow
 
-To intialize the 2nd capture device (index = 1)
+To initialize the 2nd capture device (index = 1)
 
 ```
 INPUT_SOURCE = 'DirectShow'
@@ -37,7 +38,7 @@ INPUT_ARGS['DirectShow'] = {'device': 1}
 
 ### CVCapture
 
-To intialize the 2nd capture device (index = 1)
+To initialize the 2nd capture device (index = 1)
 
 ```
 INPUT_SOURCE = 'CVCapture'
@@ -46,7 +47,7 @@ INPUT_ARGS['CVCapture'] = {'device': 1}
 
 ### AVFoundationCapture
 
-To intialize the 2nd capture device (index = 1)
+To initialize the 2nd capture device (index = 1)
 
 ```
 INPUT_SOURCE = 'AVFoundationCapture'
@@ -81,7 +82,7 @@ INPUT_ARGS['GStreamer'] = {'source': 'videotestsrc ! videoconvert ! appsink'}
 
 | Field | Value(example) | Description |
 |-------|----------------|-------------|
-| frame_rate | 10 | Limit framerate to process. If set to 10, IkaLog processes up to 10 frames per a second. |
+| frame_rate | 10 | Limit frame rate to process. If set to 10, IkaLog processes up to 10 frames per a second. |
 
 ## Configuring Plugins
 
@@ -161,7 +162,7 @@ OUTPUT_ARGS['Screenshot'] = {'dest_dir': './screenshots/'}
 |-------|----------------|-------------|
 | dest_dir | "./screenshots/" | The directory the screenshots will be saved in |
 
-### Slack: Slack Intergration
+### Slack: Slack Integration
 
 ```
 OUTPUT_ARGS['Slack'] = {
@@ -190,7 +191,7 @@ OUTPUT_ARGS['StatInk'] = {
 | Field | Value(example) | Description |
 |-------|----------------|-------------|
 | api_key | "ABCabc123" | API Key of your account in Stat.Ink |
-| dry_run | False | If False, the plugins doesn't post the payload to the server. <br> If set to "dry_run", post to the server with dry_run options (server-side dryrun) |
+| dry_run | False | If False, the plugins doesn't post the payload to the server. <br> If set to "dry_run", post to the server with dry_run options (server-side dry-run) |
 | track_special_gauge | False |  Include Special Gauge data |
 | track_special_weapon | False |  Include Special weapon activation data |
 | track_splatzone | False | Include Splat Zones counter values |
