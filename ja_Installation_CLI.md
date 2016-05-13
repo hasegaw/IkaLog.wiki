@@ -42,45 +42,6 @@ dhcp44-82:IkaLog hasegaw$ cp IkaConfig.py.sample IkaConfig.py
 dhcp44-82:IkaLog hasegaw$ vim IkaConfig.py
 ````
 
-hasegaw が開発に使っている IkaConfig.py
-````
-import sys
-
-import ikalog.inputs as inputs
-import ikalog.outputs as outputs
-from ikalog.utils import IkaUtils
-
-class IkaConfig:
-
-    def config(self):
-        if len(sys.argv) > 1: # 引数を指定した場合はその引数のファイルを読み込んで再生
-            print('input from sys.args')
-            source = inputs.CVFile()
-            source.select_source(name=sys.argv[1])
-        else:
-            if IkaUtils.isWindows():
-                source = inputs.CVCapture()
-                source.select_source(index=1)                        # キャプチャデバイスから
-            else:
-                source = inputs.AVFoundationCapture()
-                source.select_source(index=0)                        # キャプチャデバイスから
-
-        OutputPlugins = [
-            outputs.Screen(wait_ms=1, size=(640, 360)),
-            outputs.Console(),
-            outputs.DebugLog(dir='./debug/', screenshot=False),
-            source,
-        ]
-
-        print(OutputPlugins)
-
-        return [source, OutputPlugins]
-
-if __name__ == "__main__":
-    obj = IkaConfig()
-    print(obj.config())
-````
-
 ## IkaLogの更新
 
 IkaLog のファイルの入っているディレクトリ（フォルダ）まで移動して
