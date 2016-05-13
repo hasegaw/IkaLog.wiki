@@ -301,7 +301,7 @@ IkaConfig.yaml ファイルに Twitter の認証情報が平文で保存され�
 
 ### stat.ink 連携
 
-(stat.ink)[https://stat.ink/] とは、スプラトゥーンのプレイ状況をシェアできる
+[stat.ink](https://stat.ink/) とは、スプラトゥーンのプレイ状況をシェアできる
 Web サイトです。
 
 IkaLog は、 stat.ink の API 仕様に準拠した投稿プラグインを搭載しています。
