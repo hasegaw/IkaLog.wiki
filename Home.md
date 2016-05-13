@@ -2,7 +2,7 @@
 
 See [[en_Home]] for English pages.
 
-* [はじめてのIkaLog GUI版](https://github.com/hasegaw/IkaLog/blob/master/doc/IkaUI.md) - ダウンロードしたらほぼそのまま使える Windows 版バイナリ
+* [はじめてのWinIkaLog](ja_WinIkaLog) - ダウンロードしたらほぼそのまま使える Windows 版バイナリ
 * [よくある質問とその回答](ja_FAQ)
 * [HDMI キャプチャデバイスの選び方](CaptureDevices) - 動作確認済みキャプチャ機器などの情報はこちら
 * [IkaLog Store （IkaLog 作者に還元できるアフィリエイトリンク集）](http://d.ballade.jp/2015/10/IkaLogStore.html)
