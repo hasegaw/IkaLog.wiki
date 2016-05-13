@@ -1,14 +1,10 @@
-# はじめてのIkaLog GUI版
+# はじめての WinIkaLog
 
 ![Input](images/IkaUI.png)
 
-現在 Dropbox などからアルファ版スナップショットを公開しています。
+## WinIkaLog って何ができるの
 
-
-## IkaLog って何ができるの
-
-任天堂の WiiU 用ソフト「スプラトゥーン」の画面をリアルタイム解析して、
-いろいろなことができるソフトです。
+任天堂の WiiU 用ソフト「スプラトゥーン」の画面をリアルタイム解析して、いろいろなことができるソフトです。
 
 - 勝ち／負け、ステージ、ルールを時系列にログファイルへ蓄積
 - マッチ終了時のスクリーンショットを保存
@@ -17,40 +13,18 @@
 
 動作原理を知りたい方は [「スプラトゥーン」リアルタイム画像解析ツール 「IkaLog」の裏側 ](http://www.slideshare.net/TakeshiHasegawa1/20151016ssmjpikalog) まで。
 
-## (参考) IkaLog GUI 版とコマンドライン版の違い
+* IkaLog は <https://github.com/hasegaw/IkaLog> にてホストされているオープンソースソフトウェアです。
+* WinIkaLog は IkaLog をウインドウアプリとして動くようにしたバージョンです。
 
-IkaLog は <https://github.com/hasegaw/IkaLog> にてホストされている
-オープンソースソフトウェアです。
-
-IkaLog GUI 版 (IkaUI) は IkaLog をウインドウアプリとして動くように
-したバージョンです。
-
-#### GUI版のみにある機能
-
-- Windows 用 EXE アプリケーションになっているので簡単に使える
-- 設定が画面上でできる
-
-#### コマンドライン版にのみあり、現在 GUI では使えない機能
-
-すべての IkaLog の機能はまだ実装されていません。必要であればコマンドライン版を検討してください。
-
-- Fluentd 連携 (データベースやWebサービスに戦績を投稿)
-- Hue (Phillips製フルカラーLED電球)にチーム色を設定
-- そのほか自分でプラグインを自由に追加可能
-- [自分の Python スクリプトから IkaLog を利用する (Embedded IkaLog)](EmbeddedIkaLog.md)
-- etc...
-
-<br>
 ## IkaLog の入手方法
 
 公開 URL からファイルをダウンロードします。最新版はこちら:
 
 <https://dl.dropboxusercontent.com/u/14421778/IkaLog/download.html>
 
-<br>
 ## はじめての設定
 
-IkaLog をはじめて使う場合は、 IkaUI.exe を起動して設定を行ってください。
+IkaLog をはじめて使う場合は、 WinIkaLog_ja.bat を起動して設定を行ってください。
 
 ### 入力ソースの準備
 
@@ -150,7 +124,7 @@ Read from pre-recorded video file (for testing)
 指定された動画ファイルを入力ソースとして利用できます。
 主に開発時のテスト用としてつけているものです。
 
-### Screenshot ()スクリーンショット保存の設定)
+### Screenshot (スクリーンショット保存の設定)
 
 ![Screenshot](images/IkaUI_Screenshot.png)
 
@@ -242,9 +216,6 @@ AutoIT をあらかじめインストールしておく必要があります。
  - IkaLog のシーン検出誤動作で録画しっぱなしになってしまう場合は、 OBS をプレビュー状態にしておくと、とりあえず録画が開始されることを抑止できます。
 - ControlAmarecTV.au3
  - 開始／停止のタイミングで AmarecTV のショートカット Ctrl-Z を押したことにしています。
- - アマレコTV の録画状態がスクリプト上から取得できていないため、下記の前提で動作します。
-  - 録画開始するときは、その時点で録画されていない前提  
-  - 録画終了するときは、その時点で録画中の前提
 
 #### 設定方法
 
@@ -336,9 +307,6 @@ Web サイトです。
 IkaLog は、 stat.ink の API 仕様に準拠した投稿プラグインを搭載しています。
 オンにすることで Web サイトに戦績を投稿し、ブラウザ経由でステージごと／ルールごとの
 絞り込み表示などが可能になります。
-
-IkaLog のブキ認識機能（実験中）も利用できますが、正答率があまり高くありません
-（手元で 97% 程度）しかありませんので、それを承知の上ご利用ください。
 
 ![stat.ink](images/IkaUI_statink.png)
 
@@ -451,24 +419,9 @@ FFMPEG で H.264 720p 3Mbps 以上のデータであればだいたいの場合�
 
 IkaLog の開発にあたって多くの方々のご協力をいただいております。ありがとうございます。
 
-- コントリビュータの皆さん
-  - @Deathmetalland
-  - @ExceptionError
-  - @gleentea
-  - @itoooon
-  - @kshimo69
-  - @mzsm_j
-  - shinh
-  - XenonAbe
-
+- コントリビュータの皆さん https://github.com/hasegaw/IkaLog/graphs/contributors
 - IkaLog と連携するサービスを提供していただいている方
-  - @fetus_hina ([stat.ink](http://stat.ink))
-
 - そのほか各種バグ報告や、修正案、方向性の検討について様々な方から意見やアイデアをいただいた方々
-  - @apricot385
-  - @mntone
-
 - IkaLog に関して Twitter で投稿されている方々 (おかげでバグや環境依存の問題などを見つけて修正できています)
-
 - Splatoon を一緒にプレイしてくれる方々
 - Splatoon を作った方々
