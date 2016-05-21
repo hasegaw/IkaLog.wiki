@@ -4,6 +4,8 @@
 - [[en_CaptureDevices]] - list of HDMI capture devices reported by users.
 - [[en_WiiUSetup]] - WiiU Setup for IkaLog
 
+- [How to set up IkaLog and stat.ink for battle result tracking!](http://squidboards.com/guides/how-to-set-up-ikalog-and-stat-ink-for-battle-result-tracking.217/) - squidboards.com
+
 ## Instaling IkaLog from the source
 
 - [[en_PythonInstallation_Win]] - How to install Python and its modules on Windows
