@@ -5,7 +5,7 @@ See [[en_Home]] for English pages.
 * [はじめてのWinIkaLog](ja_WinIkaLog) - ダウンロードしたらほぼそのまま使える Windows 版バイナリ
 * [よくある質問とその回答](ja_FAQ)
 * [HDMI キャプチャデバイスの選び方](CaptureDevices) - 動作確認済みキャプチャ機器などの情報はこちら
-* Web フォーラム [IkaLog-ja](https://groups.google.com/forum/#!forum/ikalog-ja)
+* [IkaLog-ja](https://groups.google.com/forum/#!forum/ikalog-ja) - Google グループ(Webフォーラム)
 * [IkaLog Store （IkaLog 作者に還元できるアフィリエイトリンク集）](http://d.ballade.jp/2015/10/IkaLogStore.html)
 * [「スプラトゥーン」リアルタイム画像解析ツール 「IkaLog」の裏側 ](http://www.slideshare.net/TakeshiHasegawa1/20151016ssmjpikalog) - 動作原理を知りたい方はこちら
 
