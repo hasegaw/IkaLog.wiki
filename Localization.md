@@ -1,8 +1,8 @@
 # Localization (l10n)
 
-While IkaLog is Japanese-based software as of today, hasegaw (and probably other IkaLog developers) are flexible to support other language versions of Splatoon - if developers are interested in expanding language support. In fact, more than 50% of Splatoon sales are non-Japanese version, according to Nintendo IR. 
+While IkaLog support only a few version of Splatoon, hasegaw (and probably other IkaLog developers) are flexible to support other language versions of Splatoon - if developers are interested in expanding language support. In fact, more than 50% of Splatoon sales are non-Japanese version, according to Nintendo IR. 
 
-I'd happy to expand this software to more people,and L10N support defintely expands IkaLog community. Fortunately some people already done the most part of localization for en_US, so it's relatively easy way to move forward.
+I'd happy to expand this software to more people,and L10N support definitely expands IkaLog community. Fortunately some people already done the most part of localization for en_US, so it's relatively easy way to move forward.
 
 Documentation, Wiki postings, For pull requests,  and commit logs, either English or Japanese are accepted. I'm very flexible for any inklings.
 
