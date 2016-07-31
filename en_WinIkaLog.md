@@ -197,8 +197,8 @@ Be sure to save the output from the command prompt, as you will need to provide 
 <br>
 ## Special Thanks
 - @apricot385
-- clovervidia
-- eli
+- clovervidia (@do_not_be_mad)
+- eli (@frozenpandaman)
 - @Deathmetalland
 - @ExceptionError
 - @fetus_hina
