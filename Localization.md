@@ -13,8 +13,8 @@ Contact: @hasegaw at Twitter. Note - original IkaLog team won't localize the sof
 | Language, Region | Status | Remarks |
 |---|---|---|
 | Japanese | 100% | Baseline |
-| en_NA (North America) | 90% | Works great, excepting training of deadly weapon detection is still WIP. |
-| en_EU (Europe) | 80% | Works great. We don't have deadly weapon detection data yet. Messages are based on en_NA. |
+| en_NA (North America) | 100% |  |
+| en_EU (Europe) | 90% | Works great. We don't have deadly weapon detection data yet. Messages are based on en_NA. |
 | Other | 0% | Localization is not started. Need contributors for each region. |
 
 ## What we need
