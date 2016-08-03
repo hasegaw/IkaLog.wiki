@@ -7,7 +7,7 @@ IkaLog is Python-based software. This page describes how to install Python 3.x t
 
 ## Requirements (TBD)
 - Python 3.4.3 or 3.5 must be installed.
-- Able to import cv2 (OpenCV 3.x), numpy, and more modules.
+- Able to import cv2 (OpenCV 3.x), numpy, and more modules. Make sure build with ffmpeg (--with-ffmpeg); otherwise you'll experience serious performance degradation.
 - Encoding mode must be utf-8.
 
 
