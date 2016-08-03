@@ -41,6 +41,8 @@ USB3.0 のキャプチャデバイスを新規購入する場合は、コンピ�
 
 Mac環境の IkaLog との組み合わせ報告があったキャプチャ機器を紹介します。
 
+Mac版 IkaLog のインストールは、HomebrewによるPython環境（OpenCVなどを含む）の構築作業が必要です。自信がなければ、必ずソフトウェアが動かせることを確認してからキャプチャデバイスを購入してください。ビデオファイルを処理できるところまで持っていければ、ほぼ大丈夫です。
+
 | 推奨 | メーカー | 型番 | 仕様 | 備考 |
 |----------|------|-----|----|----|
 | ★ | Black Magic<br>Design | [UltraStudio Mini Recorder](https://www.blackmagicdesign.com/jp/store/record-capture-playback/ultrastudiothunderbolt/W-DLUS-04) | 1080p30fps<br>1080ip 60fps<br>720p 60fps | Thunderbolt 接続タイプ<br> AVFoundation Input を利用 |
