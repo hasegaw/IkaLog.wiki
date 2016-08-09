@@ -37,3 +37,5 @@ All sub abilities of the gear is re-rolled. `sub_abilities` indicates the latest
 ```
 
 ## on_spike_purchase
+
+To be implemented
