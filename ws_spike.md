@@ -2,6 +2,8 @@
 
 ## on_spike_unlock
 
+A slot for gear specified for `key` is unlocked. `sub_abilities` indicates the latest slot status.
+
 ```
 {
     "event":"on_spike_unlock",
@@ -15,7 +17,6 @@
 }
 ```
 
-A slot for gear specified for `key` is unlocked. `sub_abilities` indicates the latest slot status.
 
 
 ## on_spike_reroll
