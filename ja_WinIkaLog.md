@@ -20,7 +20,7 @@
 
 公開 URL からファイルをダウンロードします。最新版はこちら:
 
-<https://dl.dropboxusercontent.com/u/14421778/IkaLog/download.html>
+<https://hasegaw.github.io/IkaLog/>
 
 ## はじめての設定
 
