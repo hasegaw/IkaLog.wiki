@@ -11,10 +11,12 @@
 - [[en_PythonInstallation_Win]] - How to install Python and its modules on Windows
 - [[en_PythonInstallation_Mac]] - How to install Python and its modules on Mac
 - [[en_PythonInstallation_Linux]] - How to install Python and its modules on Linux
+- [Project Inq](en_Installation_Pynq) - How to run IkaLog on Digilent Pynq-Z1 board
 
 - [[en_Installation_CLI]] - Procedures to download IkaLog from GitHub and run it
 - [[en_TestingYourCaptureDevice]] - Procedures to test and configure IkaLog with your capture device
 - [[en_IkaConfig]] - How to configure IkaLog CLI
+
 
 
 ## IkaLog development and localization
