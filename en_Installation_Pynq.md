@@ -49,6 +49,37 @@ Overlay("base.bit").download()
 ```
 python3 IkaLog.py
 ```
-* Have a fun and hack!
 
+## Build OpenCV with additional HAL
+
+OpenCV 3.1 included in PYNQ doesn't utilize NEON instructions. You need to recompile OpenCV to maximize IkaLog performance. In our test, NEON-enabled OpenCV performs 2X throughput in color conversion functions.
+
+```
+  312  git clone --depth 1 https://github.com/Itseez/opencv.git
+  313  git clone --depth 1 https://github.com/Itseez/opencv_contrib.git
+  314  cd opencv
+  315  cd build/
+  316  cmake -D CMAKE_INSTALL_PREFIX=$HOME/local/ -D CMAKE_BUILD_TYPE=RELEASE \
+      　　　　　　-D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules \
+      　　　　　　-D BUILD_opencv_python3=ON -D BUILD_opencv_python2=OFF \
+      　　　　　　-D WITH_CUDA=OFF -D WITH_NEON=ON -D BUILD_EXAMPLES=OFF ..
+  317 make -j3 build && make install
+```
+
+## The opportunity of HW H.264 decoder on Raspberry Pi
+
+If you are trying to process video files on the filesystem, cv2.VideoCapture.read() functions will be the significant bottleneck. It shows IkaLog consumes 50% of the runtime is consumed by H.264 decoder.
+
+In Raspberry Pi, HW H.264 decoder can be enabled by separately sold IP license. The hardware decoder seems to be work with GStreamer. Since we already support GStreamer source, IkaLog should be able to offload the decode process to HW decoder on Raspberry Pi.
+
+See our Linux page in this wiki to get IkaLog works with GStreamer. This is still an idea and not proven.
+
+## Consideration about PYNQ default bitstream
+
+TBD
+
+
+## Have a fun and hack!
+
+Any feedbacks, pull requests are appreciated. If you are going to work on Project Inq, please contact hasegaw join IkaLog slack to maximize our bandwidth and collaborate.
 
