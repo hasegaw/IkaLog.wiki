@@ -94,7 +94,7 @@ python3 -m cProfile -s tottime IkaLog.py -f ikalog_sample.mp4 | tee output.txt
 
 ## The opportunity of HW H.264 decoder on Raspberry Pi
 
-If you are trying to process video files on the filesystem, cv2.VideoCapture.read() functions will be the significant bottleneck. It shows IkaLog consumes 50% of the runtime is consumed by H.264 decoder.
+If you are trying to process video files on the filesystem, cv2.VideoCapture.read() functions will be the significant bottleneck. It shows 50% of the runtime is consumed by H.264 decoder.
 
 In Raspberry Pi, HW H.264 decoder can be enabled by separately sold IP license. The hardware decoder seems to be work with GStreamer. Since we already support GStreamer source, IkaLog should be able to offload the decode process to HW decoder on Raspberry Pi.
 
