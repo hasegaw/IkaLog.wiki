@@ -74,6 +74,16 @@ In Raspberry Pi, HW H.264 decoder can be enabled by separately sold IP license. 
 
 See our Linux page in this wiki to get IkaLog works with GStreamer. This is still an idea and not proven.
 
+## How to switch HAL used by IkaMatcher2?
+
+See https://github.com/hasegaw/IkaLog/blob/940e797ef2d1cf8bdde4f4ea20ebbdfa18582fe1/ikalog/utils/ikamatcher2/matcher.py#L29
+
+## How to profile IkaLog?
+
+```
+python3 -m cProfile -s tottime IkaLog.py -f ikalog_sample.mp4 | tee output.txt
+```
+
 ## Consideration about PYNQ default bitstream
 
 TBD
