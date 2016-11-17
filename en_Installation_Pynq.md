@@ -50,6 +50,14 @@ Overlay("base.bit").download()
 python3 IkaLog.py
 ```
 
+### No! I don't have Wii U here!
+
+
+````
+dhcp44-82:IkaLog_github hasegaw$ wget https://dl.dropboxusercontent.com/u/14421778/IkaLog/ikalog_sample.mp4
+dhcp44-82:IkaLog_github hasegaw$ python3 IkaLog.py -f ikalog_sample.mp4
+````
+
 ## Build OpenCV with additional HAL
 
 OpenCV 3.1 included in PYNQ doesn't utilize NEON instructions. You need to recompile OpenCV to maximize IkaLog performance. In our test, NEON-enabled OpenCV performs 2X throughput in color conversion functions.
@@ -66,13 +74,12 @@ OpenCV 3.1 included in PYNQ doesn't utilize NEON instructions. You need to recom
   317 make -j3 build && make install
 ```
 
-## The opportunity of HW H.264 decoder on Raspberry Pi
+## Build IkaMatcher HAL for IkaLog
 
-If you are trying to process video files on the filesystem, cv2.VideoCapture.read() functions will be the significant bottleneck. It shows IkaLog consumes 50% of the runtime is consumed by H.264 decoder.
-
-In Raspberry Pi, HW H.264 decoder can be enabled by separately sold IP license. The hardware decoder seems to be work with GStreamer. Since we already support GStreamer source, IkaLog should be able to offload the decode process to HW decoder on Raspberry Pi.
-
-See our Linux page in this wiki to get IkaLog works with GStreamer. This is still an idea and not proven.
+```
+cd lib
+make
+```
 
 ## How to switch HAL used by IkaMatcher2?
 
@@ -83,6 +90,15 @@ See https://github.com/hasegaw/IkaLog/blob/940e797ef2d1cf8bdde4f4ea20ebbdfa18582
 ```
 python3 -m cProfile -s tottime IkaLog.py -f ikalog_sample.mp4 | tee output.txt
 ```
+
+
+## The opportunity of HW H.264 decoder on Raspberry Pi
+
+If you are trying to process video files on the filesystem, cv2.VideoCapture.read() functions will be the significant bottleneck. It shows IkaLog consumes 50% of the runtime is consumed by H.264 decoder.
+
+In Raspberry Pi, HW H.264 decoder can be enabled by separately sold IP license. The hardware decoder seems to be work with GStreamer. Since we already support GStreamer source, IkaLog should be able to offload the decode process to HW decoder on Raspberry Pi.
+
+See our Linux page in this wiki to get IkaLog works with GStreamer. This is still an idea and not proven.
 
 ## Consideration about PYNQ default bitstream
 
