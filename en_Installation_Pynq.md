@@ -76,7 +76,7 @@ OpenCV 3.1 included in PYNQ doesn't utilize NEON instructions. You need to recom
 
 ```
 cat << EOF >> ~/.bash_profile (or somewhere) 
-export LD_LIBRARY_PATH=$HOME/local/lib/:/home/hasegaw/local/lib/python3.4/dist-packages/
+export LD_LIBRARY_PATH=$HOME/local/lib/:$HOME/local/lib/python3.4/dist-packages/
 export PYTHONPATH=.:$HOME/local/lib/python3.4/dist-packages/
 EOF
 ```
