@@ -219,9 +219,9 @@ OUTPUT_ARGS['Twitter'] = {
 ```
 | Field | Value(example) | Description |
 |-------|----------------|-------------|
-| consumer_key | "ABCabc123" | API Key of your account in Stat.Ink |
+| consumer_key | "ABCabc123" | API Key of your twitter application |
 |  consumer_secret | "ABCabc123" | |
-| access_token | "ABCabc123" | |
+| access_token | "ABCabc123" | API Key of your twitter account |
 | access_token_secret | "ABCabc123" | |
 | attach_image | False | Attach a scoreboard image to the tweet. |
 | footer | "Staaay Fresh!" | Additional text message |
@@ -264,6 +264,21 @@ OUTPUT_ARGS['Description'] = {'output_filepath': 'description.txt'}
 | wait_ms | 1 | Wait time per frame processing. <br> if set to 0, 1ms per 2 sec (For performance) |
 | dir | "./screenshots" |  window, by pixel. |
 
+### VideoRecorder: Automatic control of recording software
+
+```
+#OUTPUT_PLUGINS.append('VideoRecorder')
+OUTPUT_ARGS['VideoRecorder'] = {
+    'control_obs': 'C:/IkaLog/tools/ControlAmarecTV.au3',
+    'dir': 'C:/IkaLog/videos',
+}
+```
+
+| Field | Value(example) | Description |
+|-------|----------------|-------------|
+| control_obs | "tools/ControlAmarecTV.au3" | [AutoIt](https://www.autoitscript.com/site/autoit/) task file |
+| dir | "./videos/" | Output Directory |
+
 ### DebugVideoWriter: Video Writer for Debugging (Flight Recorder)
 
 ```
@@ -288,27 +303,39 @@ No additional parameters.
 
 ### BoyomiClient: Narrator by Boyomichan
 
-Not supported in New IkaConfig yet
 ```
-def __init__(self, host='127.0.0.1', port=50001):
+OUTPUT_PLUGINS.append('Boyomi')
+OUTPUT_ARGS['Boyomi'] = {
+    'host': '127.0.0.1',
+    'port': 50001,
+    # 'dictionary_csv': 'C:/IkaLog/tools/commentator.csv',
+    # 'custom_read_csv': 'C:/IkaLog/tools/custom_read.csv',
+}
 ```
-
 
  Field | Value(example) | Description |
 |-------|----------------|-------------|
 | host | "127.0.0.1" | Hostname of BoyomiChan Server |
 | port | 24224 | port of BoyomiChan Server |
+| dictionary_csv | "path/to/file.csv" | |
+| custom_read_csv | "path/to/file.csv" | |
 
 ### MikuMikuMouth: Narration by Miku Miku Mouth
 
-Not supported in New IkaConfig yet
+```
+OUTPUT_PLUGINS.append('MikuMikuMouth')
+OUTPUT_ARGS['MikuMikuMouth'] = {
+    'host': '127.0.0.1',
+    'port': 50082,
+    # 'dictionary_csv': 'C:/IkaLog/tools/commentator.csv',
+    # 'custom_read_csv': 'C:/IkaLog/tools/custom_read.csv',
+}
+```
 
-```
-def __init__(self, host='127.0.0.1', port=50001):
-```
  Field | Value(example) | Description |
 |-------|----------------|-------------|
 | host | "127.0.0.1" | IP Address to bind |
 | port | 24224 | port number to bind |
-
+| dictionary_csv | "path/to/file.csv" | |
+| custom_read_csv | "path/to/file.csv" | |
 
