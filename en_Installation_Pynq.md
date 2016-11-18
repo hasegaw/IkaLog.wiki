@@ -83,6 +83,8 @@ EOF
 
 ## Build IkaMatcher HAL for IkaLog
 
+On some branches we have proof of concept of NEON acceleration (though we have more overhead on Python ctypes layer right now)
+
 ```
 cd lib
 make
