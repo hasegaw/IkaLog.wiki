@@ -74,6 +74,8 @@ OpenCV 3.1 included in PYNQ doesn't utilize NEON instructions. You need to recom
   317 make -j3 build && make install
 ```
 
+The build process takes several hours to complete. Run the build before you sleep.
+
 ```
 cat << EOF >> ~/.bash_profile (or somewhere) 
 export LD_LIBRARY_PATH=$HOME/local/lib/:$HOME/local/lib/python3.4/dist-packages/
