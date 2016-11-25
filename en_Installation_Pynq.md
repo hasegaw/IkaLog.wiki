@@ -1,6 +1,10 @@
 # IkaLog on Digilent Pynq board (Project Inq)
 
-Pynq is the evaluation board of Xilinx Zynq PSOC(Programmable System on Chip) that has dual-core ARM processors, 512MB DDR3 Memory, and 2X HDMI Ports. Xilinx also provides Linux image that can be written to micro SD card and boot the board easily.
+Pynq is the evaluation platform of Xilinx Zynq APSOC(All Programmable System on Chip). PYNQ-Z1 is the available evaluation board with dual-core ARM processors, 512MB DDR3 Memory, and 2X HDMI Ports. Xilinx also provides Linux image that can be written to micro SD card and boot the board easily.
+
+IkaLog is now functionable with PYNQ-Z1 (as POC.)
+
+## Why PYNQ-Z1?
 
 Generally, IkaLog needs these goods to run:
 
@@ -14,13 +18,13 @@ To obtain these, you may need to spend $300 or more. If you don't have a compute
 
 Project Inq aims to run IkaLog on an inexpensive computer. 
 
-We do know Raspberry Pi 3 is available today and it's performance is quite good, but video input features are lacking if you want to run IkaLog on the board. Of course, you still need to get a splitter.
+We do know Raspberry Pi 3 is available today, but video input features are lacking if you want to run IkaLog on the board. Of course, you still need to get a splitter.
 
-Digilent Pynq board have everything we need to run IkaLog. It has dual-core ARM processors (not so powerful indeed), and HDMI Input/Output that we have an opportunity to configure those ports as HDMI video capture device and splitter. PL also can be algorithm accelerator.
+Digilent PYNQ-Z1 board has everything we need to run IkaLog. It has dual-core ARM Cortex A9 processor that show better performance compared to RPi 3(on IkaLog workload), and HDMI Input/Output that we have an opportunity to configure those ports as HDMI video capture device and splitter. PL also can be configured as  some algorithm accelerators. 
 
 Project Inq is still Proof of Concept.
 
-## How to run IkaLog on Pynq
+## How to run IkaLog on PYNQ-Z1
 
 This procedure is subject to change.
 
