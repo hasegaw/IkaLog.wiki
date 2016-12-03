@@ -86,7 +86,7 @@ dhcp44-82:~ hasegaw$
 - [インプットプラグインを単体で動かす](インプットプラグインを単体で動かす) を参考に AVFoundationCapture.py を実行し、キャプチャ機能が動作すること、指定すべきデバイス番号を確認します。
 - IkaConfig.py で AVFoundationCapture をソースとして指定します。この際に先のデバイス番号が必要になります。
 
-#　MacPorts を使った場合
+#　MacPorts を使う場合
 
 まず [MacPorts](https://www.macports.org/install.php) と [XCode](https://itunes.apple.com/jp/app/xcode/id497799835) をインストールします。XCode は MacOS のバージョンに合わせて最新のものに更新します。 XCode を更新したら必ず `sudo port selfupdate; sudo port -uv upgrade installed` を実行します。（2016年4月、El Capitanで動作確認）
 Sierra環境でMacPortsが古いままだと [opencv #52328](https://trac.macports.org/ticket/52328) のためにopencvをビルドできないので、そのときは `sudo port selfupdate` を実行してからもう一度 opencv をインストールします。（2016年12月、 Sierra で動作確認）
