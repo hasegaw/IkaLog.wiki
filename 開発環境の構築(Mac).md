@@ -91,7 +91,9 @@ dhcp44-82:~ hasegaw$
 まず [MacPorts](https://www.macports.org/install.php) と [XCode](https://itunes.apple.com/jp/app/xcode/id497799835) をインストールします。XCode は MacOS のバージョンに合わせて最新のものに更新します。 XCode を更新したら必ず `sudo port selfupdate; sudo port -uv upgrade installed` を実行します。（2016年4月、El Capitanで動作確認）
 Sierra環境でMacPortsが古いままだと [opencv #52328](https://trac.macports.org/ticket/52328) のためにopencvをビルドできないので、そのときは `sudo port selfupdate` を実行してからもう一度 opencv をインストールします。（2016年12月、 Sierra で動作確認）
 
-## 手順（Sierraの場合は python35 などと読み替えて実行してください）
+## 手順
+
+Sierraの場合は python35 などと読み替えて実行してください
 
 ```sh
 $ sudo port selfupdate
