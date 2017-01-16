@@ -59,6 +59,7 @@ pip install urllib3
 pip install u-msgpack-python
 pip install Pillow
 pip install tornado
+pip install certifi
 ````
 
 ## More installation tasks (for IkaUI)
