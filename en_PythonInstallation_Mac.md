@@ -41,6 +41,7 @@ pip3 install urllib3
 pip3 install u-msgpack-python
 pip3 install Pillow
 pip3 install tornado
+pip3 install certifi
 ````
 
 ### wxPython (optional, needs for IkaUI components development)
