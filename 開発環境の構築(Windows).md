@@ -46,6 +46,7 @@ pip install urllib3
 pip install u-msgpack-python
 pip install Pillow
 pip install tornado
+pip install certifi
 ````
 
 IkaUI を動かす場合はさらに PyYAML, wxPython 3.x の Wheel パッケージを探してきて pip install
