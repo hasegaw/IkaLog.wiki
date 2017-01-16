@@ -47,7 +47,7 @@ Blackmagic Design社製キャプチャカード（Decklink SDK経由）
     (ikalog)$ pip install Mako numpy protobuf MarkupSafe Pillow appdirs \
                           backports-abc chainer decorator filelock \
                           msgpack-python nose py pytest pytools \
-                          six tornado umsgpack urllib3
+                          six tornado certifi umsgpack urllib3
 
 ### ikalog用のディレクトリを作成して移動
 
