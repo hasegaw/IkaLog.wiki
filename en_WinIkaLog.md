@@ -33,7 +33,7 @@ Before starting WinIkaLog, test the video capture device in 1280x720.
 
 Download the latest WinIkaLog binary from the site below.
 
-<https://dl.dropboxusercontent.com/u/14421778/IkaLog/download.html>
+<http://hasegaw.github.io/IkaLog/>
 
 
 #### Capture through AmarecTV
