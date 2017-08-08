@@ -25,6 +25,7 @@ USB3.0 のキャプチャデバイスを新規購入する場合は、コンピ�
 
 | 推奨 | メーカー | 型番 | 仕様 | 備考 |
 |----------|------|-----|----|----|
+| ★ | AVerMedia | [AVT-C878](http://www.avermedia.co.jp/product_swap/avt-c878.html) | 1080p 60fps | USB 3.0 接続タイプ <br> ドライバインストール不要 <br> ハードウェア MPEG エンコーダ搭載機 <br> レポート未確認だが動くはず |
 | ★ | AVerMedia | [AVT-C875](http://www.avermedia.co.jp/product_swap/avt-c875.html) | 1080p 60fps | USB 2.0 接続タイプ <br> Stream Engine のインストールが必要。ビットレート 60.0Mbps に指定 <br> デバイス名 "LGP Stream Engine" <br> ハードウェア MPEG エンコーダ搭載機 <br> 利用例  [AVT-C875でスプラトゥーンをキャプチャしてみたメモ(IkaLogとWebRTC)](http://mzsm.me/2015/09/23/hdmi-capture-avt-c875/)|
 | ○ | BlackMagic Design | Intensity Shuttle USB3.0 | 720p 59.94fps <br> 1080i 59.94fps | デバイス名 "Decklink Video Capture" <br> USB3.0 接続タイプ <br> Windows/Macの両方で利用可能 | 
 | ○ | AVerMedia | [GC550](http://www.avermedia.co.jp/product_swap/gc550.html) | 1080p 60fps |
@@ -45,6 +46,7 @@ Mac版 IkaLog のインストールは、HomebrewによるPython環境（OpenCV�
 
 | 推奨 | メーカー | 型番 | 仕様 | 備考 |
 |----------|------|-----|----|----|
+| ★ | AVerMedia | [AVT-C878](http://www.avermedia.co.jp/product_swap/avt-c878.html) | 1080p 60fps | USB 3.0 接続タイプ <br> ドライバインストール不要 <br> ハードウェア MPEG エンコーダ搭載機 <br> IkaLog for Splatoon 2 開発のリファレンス環境 |
 | ★ | Black Magic<br>Design | [UltraStudio Mini Recorder](https://www.blackmagicdesign.com/jp/store/record-capture-playback/ultrastudiothunderbolt/W-DLUS-04) | 1080p30fps<br>1080ip 60fps<br>720p 60fps | Thunderbolt 接続タイプ<br> AVFoundation Input を利用 |
 | ★ | Black Magic<br>Design | [Intensity Shuttle USB3.0](https://www.blackmagicdesign.com/jp/products/intensity) | 1080p30fps<br>1080p 30fps<br>720p 60fps | Thunderbolt 接続タイプ<br> AVFoundation Input を利用 |
 
