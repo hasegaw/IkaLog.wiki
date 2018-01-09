@@ -52,7 +52,7 @@ pip3 install PyYAML
 
 ### Review the installation
 
-````
+```
 dhcp44-82:~ hasegaw$ python3
 Python 3.4.3 (default, Jul 13 2015, 12:18:23)
 [GCC 4.2.1 Compatible Apple LLVM 6.1.0 (clang-602.0.53)] on darwin
