@@ -52,3 +52,48 @@ Note: Under development - Now we focus JA version only
 | salmon_run | wave_start | ML | done | |
 | salmon_run | weapon_specified | code | Partial | |
 | salmon_run | weapon_specified | ML | Need update | |
+
+# Challenges for Splatoon 2
+
+## paint_tracker
+
+* In Splatoon 1, the background color of paint counter was always black. it was easier to classify characters.
+* In Splatoon 2, the background is transparent. Needs some ML approach to the same feature.
+
+## Inklings_tracker
+
+* In Splatoon 1, all inkings shapes are very simple. IkaLog used simple algorithms to detect each status.
+* Indicators in Splatoon 2 because more colorful. Needs new approach to detect inklings.
+
+## in_game
+
+* In Splatoon 1, there is a timer icon that can be used for detection very easily.
+* In Splatoon 2, we don't see any good static icons on the screen. Needs to find something different.
+
+## Number classification
+
+* Splatoon 2 fonts are thin. If we use the original approach, confusion of 1/7 happens. Need some updates.
+
+## Map View
+
+* In Splatoon 2, players can see the stage by pressing X button, it disturbs image recognition.
+* We have an opportunity to detect "when/how long the player activated map view" and log as timeline events.
+
+## Console message
+
+* Some messages, such as Friends online and Capture button, disturbs image recognition.
+
+# Other Challenges
+
+## Looking for new ML approaches
+
+* SVM is the goal? Hmm, maybe it isn't. IkaLog runs 100+ classes classification real-time.
+* Neural network? could be, but convolution is not applicable for the cpu-based application.
+* IkaMatcher is actually fast enough (run in microseconds) in typical computers with x86 CPUs, if it is applicable and we can tune the parameters. 
+* OpenCV has SVM and MLP features, but it's python binding lacks (or limited) load/save of trained models.
+* Python community has much ML modules but what we need is for ultra-fast, real-time detection.
+* Each classifier need to run in sub-millisecond order in typical users' hardware!
+* It also should work on non-powerful processors (such as dual-core ARM)
+
+
+
