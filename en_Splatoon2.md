@@ -18,7 +18,7 @@ Note: Under development - Now we focus JA version only
 | Game | paint_tracker | code | done | |
 | Game | paint_tracker | ML | partial | Need new feature extraction method |
 | Game | inklings_tracker |  |  | Need new feature extraction method |
-| Game | ranked_battle_events | Cram Blitz | done | Using old image matching method |
+| Game | ranked_battle_events | Clam Blitz | done | Using old image matching method |
 | Game | ranked_battle_events | Rainmaker | done | Using old image matching method |
 | Game | ranked_battle_events | Splat Zones | done | Using old image matching method |
 | Game | ranked_battle_events | Tower Control | Partical | Using old image matching method<br>No checkpoint detections yet. |
