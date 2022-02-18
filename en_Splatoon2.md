@@ -21,7 +21,7 @@ Note: Under development - Now we focus JA version only
 | Game | ranked_battle_events | Clam Blitz | done | Using old image matching method |
 | Game | ranked_battle_events | Rainmaker | done | Using old image matching method |
 | Game | ranked_battle_events | Splat Zones | done | Using old image matching method |
-| Game | ranked_battle_events | Tower Control | Partical | Using old image matching method<br>No checkpoint detections yet. |
+| Game | ranked_battle_events | Tower Control | done | Using old image matching method<br>No checkpoint detections yet. |
 | Game | ranked_battle_events | Tower Control: Checkpoints | | Need samples |
 | Game | special_weapon_activiation | code | done | |
 | Game | special_weapon_activiation | ML | Need update | |
@@ -30,6 +30,8 @@ Note: Under development - Now we focus JA version only
 | Game | start: rule | code | done | |
 | Game | start: rule | ML | partial | Need update |
 | Game | sub_weapon |  | WIP | |
+| Game | timer_icon | Read timer value | done | |
+| Game | timer_icon | Read overtime status | done? | |
 | result | judge | Win/Lose detection | done |  |
 | result | scoreboard | numbers classification | done | ML models needs to be updated |
 | result | scoreboard | weapons classification | - | ML models needs to be generated |
